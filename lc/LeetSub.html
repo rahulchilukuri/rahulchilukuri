@@ -55,8 +55,40 @@ code{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:.92em}
 @media(prefers-color-scheme:dark){.dE{color:#6fd39f;background:#16301f}.dM{color:#f2c35b;background:#33280f}.dH{color:#ff8a80;background:#3a1714}}
 summary{flex-wrap:wrap}.pg{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px}.pgl{font-size:11px;font-weight:700;color:var(--mute);min-width:104px}
 .chl{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin-right:2px}
-</style><!--/px--></head><body>
-<header><div class="hrow"><h1>LeetCode Submissions — revision edition</h1><button class="btn" id="st" aria-expanded="false">☰ Contents</button><button class="btn" id="ft" aria-expanded="false">Search &amp; filters ▾</button></div>
+</style><!--/px--><!--qz--><style>
+#hh.on,#qb.on{background:var(--accbg);border-color:var(--acc);color:var(--acc)}
+#qb .due{display:inline-block;min-width:18px;padding:0 5px;margin-left:4px;border-radius:999px;background:var(--acc);color:#fff;font-size:11px;line-height:17px;text-align:center}
+#qb .due:empty{display:none}
+/* hide-hints mode */
+.nohint .pill,.nohint .ptg,.nohint .chip[data-g],.nohint .pchip,.nohint #pall,.nohint #pchips,.nohint nav,.nohint #st,.nohint main>section:not(#mixed)>h2,.nohint #roi{display:none!important}
+.nohint .wrap{grid-template-columns:1fr!important}
+.nohint .card:not(.rev) .sol{display:none}
+.nohint .card.rev .pill,.nohint .card.rev .ptg{display:inline-block!important}
+.revb{display:none;margin:14px 0 4px;padding:7px 12px;border:1px dashed var(--acc);border-radius:8px;background:transparent;color:var(--acc);cursor:pointer;font-size:13px}
+.nohint .card:not(.rev) .revb{display:inline-block}
+#mixed h2{font-size:17px;margin:26px 0 10px}#mixed h2 span{color:var(--mute);font-weight:400;font-size:14px}
+/* quiz */
+#qz{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:none;align-items:flex-start;justify-content:center;padding:4vh 16px;overflow:auto}
+#qz.open{display:flex}
+.qzp{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;width:min(980px,100%);padding:18px 22px 22px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.qzh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.qzh h3{margin:0;font-size:17px;flex:1}
+.qzs{color:var(--mute);font-size:13px;margin:4px 0 10px}
+.qzc{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0 12px;font-size:13px;color:var(--mute)}
+.qzc .chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.qzt{font-size:19px;font-weight:650;margin:6px 0 2px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.qzd{border-top:1px solid var(--line);margin-top:8px;padding-top:6px;max-height:48vh;overflow:auto}
+.qzd img{max-width:100%;height:auto}.qzd pre{white-space:pre-wrap}
+.qzg{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.qzg select,.qzg textarea{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 9px;font:inherit;font-size:14px}
+.qzg textarea{flex:1;min-width:260px;height:38px;resize:vertical}
+.qzr{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.qzv{font-weight:650;margin-bottom:6px}.qzv.ok{color:#2f7d4f}.qzv.no{color:#b5523f}
+.qzr .pill,.qzr .ptg{display:inline-block!important;margin-right:6px}
+.qzk{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn.good{border-color:#2f7d4f;color:#2f7d4f}.btn.bad{border-color:#b5523f;color:#b5523f}.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.qzm{color:var(--mute);font-size:12.5px;margin-top:10px}
+</style><!--/qz--></head><body>
+<header><div class="hrow"><h1>LeetCode Submissions — revision edition</h1><!--qz--><button class="btn" id="qb" title="Quiz mode (q)">🎯 Quiz<span class="due"></span></button><button class="btn" id="hh" aria-pressed="false" title="Hide every pattern, tag and solution until you reveal it">Hide patterns</button><!--/qz--><button class="btn" id="st" aria-expanded="false">☰ Contents</button><button class="btn" id="ft" aria-expanded="false">Search &amp; filters ▾</button></div>
 <div class="sub">@rahul-chilukuri · 420 accepted problems + 1 note · grouped by pattern · Claude generated from LeetSub.html</div>
 <div id="filters" class="collapsed"><div class="bar"><input id="q" placeholder="Search titles and code (e.g. PriorityQueue, dp[, median)…"><button class="btn" id="ex">Expand all</button><button class="btn" id="co">Collapse all</button><button class="btn" id="rnd">Random problem</button><span id="count"></span></div>
 <div class="chips"><button class="chip lchip" data-l="b75">Blind 75 <span>73</span></button><button class="chip lchip" data-l="nc150">NeetCode 150 <span>120</span></button><span class="sep"></span><button class="chip" data-g="Notes">Notes <span>1</span></button><button class="chip" data-g="Sliding Window">Sliding Window <span>18</span></button><button class="chip" data-g="Two Pointers">Two Pointers <span>45</span></button><button class="chip" data-g="Fast and Slow Pointers">Fast and Slow Pointers <span>9</span></button><button class="chip" data-g="Prefix Sum">Prefix Sum <span>14</span></button><button class="chip" data-g="Hashing">Hashing <span>27</span></button><button class="chip" data-g="Recursion Backtracking">Recursion Backtracking <span>16</span></button><button class="chip" data-g="DFS">DFS <span>5</span></button><button class="chip" data-g="BFS">BFS <span>3</span></button><button class="chip" data-g="Topological Sort">Topological Sort <span>4</span></button><button class="chip" data-g="Bit Manipulation">Bit Manipulation <span>13</span></button><button class="chip" data-g="Greedy">Greedy <span>11</span></button><button class="chip" data-g="Intervals">Intervals <span>7</span></button><button class="chip" data-g="Binary Search">Binary Search <span>25</span></button><button class="chip" data-g="DP">DP <span>24</span></button><button class="chip" data-g="Priority Queue">Priority Queue <span>15</span></button><button class="chip" data-g="Trees">Trees <span>56</span></button><button class="chip" data-g="Graphs">Graphs <span>4</span></button><button class="chip" data-g="Union Find">Union Find <span>3</span></button><button class="chip" data-g="Tries">Tries <span>5</span></button><button class="chip" data-g="Monotonic Queue-Stack">Monotonic Queue-Stack <span>5</span></button><button class="chip" data-g="Stack">Stack <span>19</span></button><button class="chip" data-g="Linked List">Linked List <span>20</span></button><button class="chip" data-g="Design">Design <span>12</span></button><button class="chip" data-g="Arrays, Strings &amp; Math">Arrays, Strings &amp; Math <span>53</span></button><button class="chip" data-g="Database / SQL">Database / SQL <span>5</span></button><button class="chip" data-g="JavaScript">JavaScript <span>2</span></button></div><!--px--><div class="chips" style="margin-top:12px"><span class="chl">Patterns</span><button class="chip" id="pall" title="Off: cards with ANY selected pattern. On: cards with ALL selected patterns.">Match all</button><span class="sep"></span><span class="chl">Difficulty</span><button class="chip dchip" data-df="E">Easy</button><button class="chip dchip" data-df="M">Medium</button><button class="chip dchip" data-df="H">Hard</button><span class="chl" style="text-transform:none;letter-spacing:0">· tags from LeetCode topics + sub-patterns; click a tag on any card to filter</span></div><div id="pchips"><div class="pg"><span class="pgl">Core</span><button class="chip pchip" data-tg="0">Arrays &amp; Strings (basics) <span>15</span></button><button class="chip pchip" data-tg="1">Arrays &amp; Hashing <span>82</span></button><button class="chip pchip" data-tg="2">Two Pointers <span>81</span></button><button class="chip pchip" data-tg="3">Fast &amp; Slow Pointers <span>9</span></button><button class="chip pchip" data-tg="4">Sliding Window <span>21</span></button><button class="chip pchip" data-tg="5">Prefix Sum <span>19</span></button><button class="chip pchip" data-tg="6">Stack <span>39</span></button><button class="chip pchip" data-tg="7">Monotonic Stack / Queue <span>7</span></button><button class="chip pchip" data-tg="8">Linked List <span>41</span></button><button class="chip pchip" data-tg="9">Binary Search <span>41</span></button><button class="chip pchip" data-tg="10">Binary Search on Answer <span>4</span></button><button class="chip pchip" data-tg="11">Intervals <span>7</span></button><button class="chip pchip" data-tg="12">Line Sweep / Difference Array <span>2</span></button><button class="chip pchip" data-tg="13">Greedy <span>24</span></button><button class="chip pchip" data-tg="14">Sorting <span>48</span></button><button class="chip pchip" data-tg="15">Cyclic Sort <span>4</span></button><button class="chip pchip" data-tg="16">Backtracking <span>20</span></button><button class="chip pchip" data-tg="17">Bit Manipulation <span>24</span></button><button class="chip pchip" data-tg="18">Math &amp; Geometry <span>46</span></button><button class="chip pchip" data-tg="19">Simulation &amp; Matrix <span>26</span></button><button class="chip pchip" data-tg="20">String Matching <span>6</span></button></div><div class="pg"><span class="pgl">Trees &amp; Graphs</span><button class="chip pchip" data-tg="21">Trees <span>58</span></button><button class="chip pchip" data-tg="22">BST <span>15</span></button><button class="chip pchip" data-tg="23">Tries <span>7</span></button><button class="chip pchip" data-tg="24">DFS <span>61</span></button><button class="chip pchip" data-tg="25">BFS <span>43</span></button><button class="chip pchip" data-tg="26">Grid / Matrix Traversal <span>9</span></button><button class="chip pchip" data-tg="27">Graphs <span>13</span></button><button class="chip pchip" data-tg="28">Topological Sort <span>4</span></button><button class="chip pchip" data-tg="29">Union Find <span>6</span></button></div><div class="pg"><span class="pgl">Heaps</span><button class="chip pchip" data-tg="32">Heap / Priority Queue <span>21</span></button><button class="chip pchip" data-tg="33">Heap · Top-K <span>7</span></button><button class="chip pchip" data-tg="34">Heap · Two Heaps <span>2</span></button><button class="chip pchip" data-tg="35">Heap · K-way Merge <span>3</span></button></div><div class="pg"><span class="pgl">DP</span><button class="chip pchip" data-tg="36">DP <span>40</span></button><button class="chip pchip" data-tg="37">DP · 1D / Sequence <span>20</span></button><button class="chip pchip" data-tg="38">DP · Knapsack <span>5</span></button><button class="chip pchip" data-tg="39">DP · Strings <span>9</span></button><button class="chip pchip" data-tg="40">DP · Grid <span>1</span></button><button class="chip pchip" data-tg="42">DP · Stock / State Machine <span>1</span></button><button class="chip pchip" data-tg="43">DP · Bitmask <span>1</span></button><button class="chip pchip" data-tg="44">DP · Trees <span>3</span></button></div><div class="pg"><span class="pgl">Advanced</span><button class="chip pchip" data-tg="45">TreeMap / Ordered Set <span>2</span></button><button class="chip pchip" data-tg="46">Segment / Fenwick Tree <span>1</span></button><button class="chip pchip" data-tg="47">Quickselect &amp; Bucket Sort <span>8</span></button><button class="chip pchip" data-tg="48">Divide &amp; Conquer <span>16</span></button><button class="chip pchip" data-tg="49">Randomized <span>1</span></button><button class="chip pchip" data-tg="50">Iterator <span>1</span></button><button class="chip pchip" data-tg="51">Design <span>26</span></button><button class="chip pchip" data-tg="53">SQL <span>5</span></button></div></div><!--/px--></div></header>
@@ -23720,4 +23752,89 @@ document.getElementById('ex').onclick=()=>cards.forEach(c=>{if(!c.classList.cont
 document.getElementById('co').onclick=()=>cards.forEach(c=>c.open=false);
 document.getElementById('rnd').onclick=()=>{const v=cards.filter(c=>!c.classList.contains('hide')&&c.dataset.g!=='Notes');if(!v.length)return;const c=v[Math.floor(Math.random()*v.length)];c.open=true;c.scrollIntoView({behavior:'smooth'});};
 apply();
-</script><!--px--><script>(function(){const sync=()=>{document.querySelectorAll(".pchip").forEach(b=>b.classList.toggle("on",ton.has(+b.dataset.tg)));document.querySelectorAll(".ptg").forEach(b=>b.classList.toggle("on",ton.has(+b.dataset.t)));document.querySelectorAll(".dchip").forEach(b=>b.classList.toggle("on",dfon.has(b.dataset.df)));document.getElementById("pall").classList.toggle("on",pall);};const tog=i=>{ton.has(i)?ton.delete(i):ton.add(i);sync();apply();};document.querySelectorAll(".pchip").forEach(b=>b.onclick=()=>tog(+b.dataset.tg));document.querySelectorAll(".dchip").forEach(b=>b.onclick=()=>{const x=b.dataset.df;dfon.has(x)?dfon.delete(x):dfon.add(x);sync();apply();});document.getElementById("pall").onclick=()=>{pall=!pall;sync();apply();};document.addEventListener("click",e=>{const t=e.target.closest(".ptg");if(!t)return;e.preventDefault();e.stopPropagation();tog(+t.dataset.t);setF(true);},true);})();</script><!--/px--></body></html>
+</script><!--px--><script>(function(){const sync=()=>{document.querySelectorAll(".pchip").forEach(b=>b.classList.toggle("on",ton.has(+b.dataset.tg)));document.querySelectorAll(".ptg").forEach(b=>b.classList.toggle("on",ton.has(+b.dataset.t)));document.querySelectorAll(".dchip").forEach(b=>b.classList.toggle("on",dfon.has(b.dataset.df)));document.getElementById("pall").classList.toggle("on",pall);};const tog=i=>{ton.has(i)?ton.delete(i):ton.add(i);sync();apply();};document.querySelectorAll(".pchip").forEach(b=>b.onclick=()=>tog(+b.dataset.tg));document.querySelectorAll(".dchip").forEach(b=>b.onclick=()=>{const x=b.dataset.df;dfon.has(x)?dfon.delete(x):dfon.add(x);sync();apply();});document.getElementById("pall").onclick=()=>{pall=!pall;sync();apply();};document.addEventListener("click",e=>{const t=e.target.closest(".ptg");if(!t)return;e.preventDefault();e.stopPropagation();tog(+t.dataset.t);setF(true);},true);})();</script><!--/px--><!--qz--><div id="qz" role="dialog" aria-modal="true" aria-label="Quiz"><div class="qzp">
+<div class="qzh"><h3>🎯 Pattern quiz</h3><button class="btn" id="qzx">Close ✕</button></div>
+<div class="qzs" id="qzs"></div>
+<div class="qzc">Difficulty:<button class="chip" data-qd="E">Easy</button><button class="chip on" data-qd="M">Medium</button><button class="chip on" data-qd="H">Hard</button><span class="sep"></span>List:<button class="chip" data-ql="b75">Blind 75</button><button class="chip" data-ql="nc150">NeetCode 150</button></div>
+<div id="qzbody"></div>
+</div></div>
+<script>
+(function(){
+const DAY=864e5, STEPS=[1,3,7,21,45];
+const all=[...document.querySelectorAll('details.card')].filter(c=>c.dataset.g&&c.dataset.g!=='Notes');
+const keyOf=c=>{const a=c.querySelector('a.lc');return a?a.getAttribute('href').replace(/^.*problems\/|\/$/g,''):c.id;};
+let sr={};try{sr=JSON.parse(localStorage.getItem('lcsr')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('lcsr',JSON.stringify(sr))}catch(e){}};
+let qd=new Set(['M','H']),ql=new Set();
+try{const s=JSON.parse(localStorage.getItem('lcqzf')||'null');if(s){qd=new Set(s.d);ql=new Set(s.l);}}catch(e){}
+const saveF=()=>{try{localStorage.setItem('lcqzf',JSON.stringify({d:[...qd],l:[...ql]}))}catch(e){}};
+const pats=[...new Set(all.map(c=>c.dataset.g))].sort();
+const pool=()=>all.filter(c=>(!qd.size||qd.has(c.dataset.d))&&[...ql].every(l=>(c.dataset.l||'').split(' ').includes(l)));
+const now=()=>Date.now();
+const dueList=P=>P.filter(c=>sr[keyOf(c)]&&sr[keyOf(c)].due<=now()).sort((a,b)=>sr[keyOf(a)].due-sr[keyOf(b)].due);
+const qz=document.getElementById('qz'),body=document.getElementById('qzbody'),stat=document.getElementById('qzs'),qb=document.getElementById('qb');
+function badge(){const n=dueList(all).length;qb.querySelector('.due').textContent=n?n:'';}
+function stats(){const P=pool(),d=dueList(P).length,seen=P.filter(c=>sr[keyOf(c)]).length,mast=P.filter(c=>sr[keyOf(c)]&&sr[keyOf(c)].s>=STEPS.length-1).length;
+stat.textContent=`${P.length} problems in this set · ${d} due for re-solve · ${seen} reviewed · ${P.length-seen} never quizzed · ${mast} mastered (passed the 21-day review)`;}
+let cur=null,last=null;
+function pick(){const P=pool();if(!P.length)return null;const d=dueList(P).filter(c=>c!==last);if(d.length)return d[0];
+const fresh=P.filter(c=>!sr[keyOf(c)]&&c!==last);const src=fresh.length?fresh:P.filter(c=>c!==last);return src.length?src[Math.floor(Math.random()*src.length)]:P[0];}
+const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function show(c){cur=c;last=c;stats();if(!c){body.innerHTML='<p class="qzm">No problems match these filters.</p>';return;}
+const k=keyOf(c),r=sr[k],df=c.querySelector('.df'),lists=[...c.querySelectorAll('summary .bd')].map(b=>b.outerHTML).join('');
+const tag=r?(r.due<=now()?'<span class="qzm">· due for re-solve</span>':''):'<span class="qzm">· new</span>';
+body.innerHTML=`<div class="qzt">${df?df.outerHTML:''}<span>${esc(c.querySelector('summary .t').textContent)}</span>${lists}${tag}</div>
+<div class="qzd">${c.querySelector('.desc').innerHTML}</div>
+<div class="qzg"><select id="qzsel"><option value="">Which pattern? …</option>${pats.map(p=>`<option>${esc(p)}</option>`).join('')}</select>
+<textarea id="qzap" placeholder="Approach + time/space complexity (for yourself, not graded)"></textarea>
+<button class="btn pri" id="qzrv">Reveal (Enter)</button><button class="btn" id="qzsk">Skip</button></div>
+<div id="qzres"></div><div class="qzm">Tip: decide the pattern from the description in under 2 minutes, then write the solution in a blank editor before you reveal. Keys: Enter reveal · 1 got it · 2 missed · n next · Esc close.</div>`;
+document.getElementById('qzrv').onclick=reveal;document.getElementById('qzsk').onclick=()=>show(pick());
+body.querySelector('.qzd').scrollTop=0;setTimeout(()=>document.getElementById('qzsel').focus(),0);}
+function reveal(){if(!cur||document.getElementById('qzk'))return;const g=document.getElementById('qzsel').value,ok=g&&g===cur.dataset.g;
+const tags=[...cur.querySelectorAll('summary .ptg')].map(t=>`<span class="ptg">${esc(t.textContent)}</span>`).join('');
+const sols=[...cur.querySelectorAll('.sol')].map(s=>s.outerHTML).join('');
+document.getElementById('qzres').innerHTML=`<div class="qzr"><div class="qzv ${g?(ok?'ok':'no'):''}">${g?(ok?'✓ Right — ':'✗ Not quite — '):''}Pattern: <span class="pill">${esc(cur.dataset.g)}</span>${tags}</div>${sols}
+<div class="qzk" id="qzk"><button class="btn good" id="qzg">✓ Got it — recalled pattern and solution (1)</button><button class="btn bad" id="qzm">✗ Missed — show again tomorrow (2)</button><button class="btn" id="qzo">Open in page</button></div>
+<div class="qzm" id="qzn"></div></div>`;
+document.getElementById('qzg').onclick=()=>grade(true);document.getElementById('qzm').onclick=()=>grade(false);
+document.getElementById('qzo').onclick=()=>{const c=cur;close();c.classList.add('rev');c.open=true;c.scrollIntoView({behavior:'smooth'});};
+document.getElementById('qzres').scrollIntoView({behavior:'smooth',block:'nearest'});}
+function grade(good){const k=keyOf(cur),r=sr[k]||{s:-1,n:0};r.n=(r.n||0)+1;r.s=good?Math.min(r.s+1,STEPS.length-1):0;r.due=now()+STEPS[r.s]*DAY-36e5;r.last=now();sr[k]=r;save();badge();
+const nx=document.getElementById('qzn');nx.textContent=`Next review in ${STEPS[r.s]} day${STEPS[r.s]>1?'s':''}.`;
+document.getElementById('qzk').innerHTML='<button class="btn pri" id="qznx">Next problem → (n)</button>';document.getElementById('qznx').onclick=()=>show(pick());document.getElementById('qznx').focus();}
+function open(){qz.classList.add('open');qb.classList.add('on');document.body.style.overflow='hidden';show(pick());}
+function close(){qz.classList.remove('open');qb.classList.remove('on');document.body.style.overflow='';}
+qb.onclick=open;document.getElementById('qzx').onclick=close;qz.addEventListener('click',e=>{if(e.target===qz)close();});
+document.querySelectorAll('[data-qd]').forEach(b=>{b.classList.toggle('on',qd.has(b.dataset.qd));b.onclick=()=>{const x=b.dataset.qd;qd.has(x)?qd.delete(x):qd.add(x);b.classList.toggle('on');saveF();show(pick());};});
+document.querySelectorAll('[data-ql]').forEach(b=>{b.classList.toggle('on',ql.has(b.dataset.ql));b.onclick=()=>{const x=b.dataset.ql;ql.has(x)?ql.delete(x):ql.add(x);b.classList.toggle('on');saveF();show(pick());};});
+addEventListener('keydown',e=>{const t=document.activeElement.tagName;
+if(!qz.classList.contains('open')){if(e.key==='q'&&t!=='INPUT'&&t!=='TEXTAREA'){e.preventDefault();open();}return;}
+if(e.key==='Escape'){close();return;}
+if(t==='TEXTAREA')return;
+if(e.key==='Enter'&&!document.getElementById('qzk')){e.preventDefault();reveal();}
+else if(e.key==='1'&&document.getElementById('qzg'))grade(true);
+else if(e.key==='2'&&document.getElementById('qzm'))grade(false);
+else if(e.key==='n'&&document.getElementById('qznx'))show(pick());});
+badge();
+
+/* ---- hide-patterns mode ---- */
+const hh=document.getElementById('hh'),main=document.querySelector('main');
+const home=all.map(c=>[c,c.parentNode,c.nextSibling]);
+all.forEach(c=>{const b=document.createElement('button');b.className='revb';b.type='button';b.textContent='Reveal pattern, tags & solution';
+b.onclick=()=>c.classList.add('rev');c.querySelector('.desc').after(b);});
+let mixed=null;
+function setH(on){document.body.classList.toggle('nohint',on);hh.classList.toggle('on',on);hh.setAttribute('aria-pressed',on);hh.textContent=on?'Show patterns':'Hide patterns';
+try{localStorage.setItem('lcnohint',on?'1':'0')}catch(e){}
+if(on){all.forEach(c=>c.classList.remove('rev'));
+ mixed=document.createElement('section');mixed.id='mixed';mixed.innerHTML=`<h2>All problems, shuffled <span>${all.length} · patterns hidden</span></h2>`;
+ const firstSec=main.querySelector('section');main.insertBefore(mixed,firstSec);
+ const s=[...all];for(let i=s.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[s[i],s[j]]=[s[j],s[i]];}
+ s.forEach(c=>{c.open=false;mixed.appendChild(c);});}
+else{if(mixed){home.forEach(([c,par])=>par.appendChild(c));mixed.remove();mixed=null;}
+ all.forEach(c=>c.classList.remove('rev'));}
+if(typeof apply==='function')apply();if(mixed)mixed.classList.remove('hide');}
+hh.onclick=()=>setH(!document.body.classList.contains('nohint'));
+let h0=false;try{h0=localStorage.getItem('lcnohint')==='1'}catch(e){}if(h0)setH(true);
+})();
+</script><!--/qz--></body></html>
