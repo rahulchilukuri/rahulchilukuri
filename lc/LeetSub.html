@@ -91,13 +91,13 @@ summary{flex-wrap:wrap}.pg{display:flex;gap:6px;flex-wrap:wrap;align-items:cente
 .btn.good{border-color:#2f7d4f;color:#2f7d4f}.btn.bad{border-color:#b5523f;color:#b5523f}.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
 .qzm{color:var(--mute);font-size:12.5px;margin-top:10px}
 </style><!--/qz--></head><body>
-<header><div class="hrow"><h1>LeetCode Submissions — revision edition</h1><!--cq--><a class="btn" id="cqlink" href="LC-Company-Questions.html" title="LeetCode questions asked by company (Amazon, Google, Meta, Microsoft, Apple, Uber, Airbnb)" style="text-decoration:none">🏢 Questions by company →</a><!--/cq--><!--qz--><button class="btn" id="qb" title="Quiz mode (q)">🎯 Quiz<span class="due"></span></button><button class="btn" id="hh" aria-pressed="false" title="Hide patterns, tags and solutions until you reveal them">Hide patterns</button><button class="btn" id="hd" aria-pressed="false" title="Hide difficulty badges until you reveal them">Hide difficulty</button><!--/qz--><button class="btn" id="st" aria-expanded="false">☰ Contents</button><button class="btn" id="ft" aria-expanded="false">Search &amp; filters ▾</button></div>
-<div class="sub">@rahul-chilukuri · 420 accepted problems + 1 note · grouped by pattern · Claude generated from LeetSub.html</div>
+<header><div class="hrow"><h1>LeetCode Submissions — revision edition</h1><!--cq--><a class="btn" id="notelink" href="LeetNotes.html" title="Patterns, templates, gotchas and the key idea of every problem" style="text-decoration:none">📝 Notes</a><a class="btn" id="cqlink" href="LC-Company-Questions.html" title="LeetCode questions asked by company (Amazon, Google, Meta, Microsoft, Apple, Uber, Airbnb)" style="text-decoration:none">🏢 Questions by company →</a><!--/cq--><!--qz--><button class="btn" id="qb" title="Quiz mode (q)">🎯 Quiz<span class="due"></span></button><button class="btn" id="hh" aria-pressed="false" title="Hide patterns, tags and solutions until you reveal them">Hide patterns</button><button class="btn" id="hd" aria-pressed="false" title="Hide difficulty badges until you reveal them">Hide difficulty</button><!--/qz--><button class="btn" id="st" aria-expanded="false">☰ Contents</button><button class="btn" id="ft" aria-expanded="false">Search &amp; filters ▾</button></div>
+<div class="sub">@rahul-chilukuri · 419 accepted problems + 1 note · grouped by pattern · Claude generated from LeetSub.html</div>
 <div id="filters" class="collapsed"><div class="bar"><input id="q" placeholder="Search titles and code (e.g. PriorityQueue, dp[, median)…"><button class="btn" id="ex">Expand all</button><button class="btn" id="co">Collapse all</button><button class="btn" id="rnd">Random problem</button><span id="count"></span></div>
-<div class="chips"><button class="chip lchip" data-l="b75">Blind 75 <span>73</span></button><button class="chip lchip" data-l="nc150">NeetCode 150 <span>120</span></button><span class="sep"></span><button class="chip" data-g="Notes">Notes <span>1</span></button><button class="chip" data-g="Sliding Window">Sliding Window <span>18</span></button><button class="chip" data-g="Two Pointers">Two Pointers <span>45</span></button><button class="chip" data-g="Fast and Slow Pointers">Fast and Slow Pointers <span>9</span></button><button class="chip" data-g="Prefix Sum">Prefix Sum <span>14</span></button><button class="chip" data-g="Hashing">Hashing <span>27</span></button><button class="chip" data-g="Recursion Backtracking">Recursion Backtracking <span>16</span></button><button class="chip" data-g="DFS">DFS <span>5</span></button><button class="chip" data-g="BFS">BFS <span>3</span></button><button class="chip" data-g="Topological Sort">Topological Sort <span>4</span></button><button class="chip" data-g="Bit Manipulation">Bit Manipulation <span>13</span></button><button class="chip" data-g="Greedy">Greedy <span>11</span></button><button class="chip" data-g="Intervals">Intervals <span>7</span></button><button class="chip" data-g="Binary Search">Binary Search <span>25</span></button><button class="chip" data-g="DP">DP <span>24</span></button><button class="chip" data-g="Priority Queue">Priority Queue <span>15</span></button><button class="chip" data-g="Trees">Trees <span>56</span></button><button class="chip" data-g="Graphs">Graphs <span>4</span></button><button class="chip" data-g="Union Find">Union Find <span>3</span></button><button class="chip" data-g="Tries">Tries <span>5</span></button><button class="chip" data-g="Monotonic Queue-Stack">Monotonic Queue-Stack <span>5</span></button><button class="chip" data-g="Stack">Stack <span>19</span></button><button class="chip" data-g="Linked List">Linked List <span>20</span></button><button class="chip" data-g="Design">Design <span>12</span></button><button class="chip" data-g="Arrays, Strings &amp; Math">Arrays, Strings &amp; Math <span>53</span></button><button class="chip" data-g="Database / SQL">Database / SQL <span>5</span></button><button class="chip" data-g="JavaScript">JavaScript <span>2</span></button></div><!--px--><div class="chips" style="margin-top:12px"><span class="chl">Patterns</span><button class="chip" id="pall" title="Off: cards with ANY selected pattern. On: cards with ALL selected patterns.">Match all</button><span class="sep"></span><span class="chl">Difficulty</span><button class="chip dchip" data-df="E">Easy</button><button class="chip dchip" data-df="M">Medium</button><button class="chip dchip" data-df="H">Hard</button><span class="chl" style="text-transform:none;letter-spacing:0">· tags from LeetCode topics + sub-patterns; click a tag on any card to filter</span></div><div id="pchips"><div class="pg"><span class="pgl">Core</span><button class="chip pchip" data-tg="0">Arrays &amp; Strings (basics) <span>15</span></button><button class="chip pchip" data-tg="1">Arrays &amp; Hashing <span>82</span></button><button class="chip pchip" data-tg="2">Two Pointers <span>81</span></button><button class="chip pchip" data-tg="3">Fast &amp; Slow Pointers <span>9</span></button><button class="chip pchip" data-tg="4">Sliding Window <span>21</span></button><button class="chip pchip" data-tg="5">Prefix Sum <span>19</span></button><button class="chip pchip" data-tg="6">Stack <span>39</span></button><button class="chip pchip" data-tg="7">Monotonic Stack / Queue <span>7</span></button><button class="chip pchip" data-tg="8">Linked List <span>41</span></button><button class="chip pchip" data-tg="9">Binary Search <span>41</span></button><button class="chip pchip" data-tg="10">Binary Search on Answer <span>4</span></button><button class="chip pchip" data-tg="11">Intervals <span>7</span></button><button class="chip pchip" data-tg="12">Line Sweep / Difference Array <span>2</span></button><button class="chip pchip" data-tg="13">Greedy <span>24</span></button><button class="chip pchip" data-tg="14">Sorting <span>48</span></button><button class="chip pchip" data-tg="15">Cyclic Sort <span>4</span></button><button class="chip pchip" data-tg="16">Backtracking <span>20</span></button><button class="chip pchip" data-tg="17">Bit Manipulation <span>24</span></button><button class="chip pchip" data-tg="18">Math &amp; Geometry <span>46</span></button><button class="chip pchip" data-tg="19">Simulation &amp; Matrix <span>26</span></button><button class="chip pchip" data-tg="20">String Matching <span>6</span></button></div><div class="pg"><span class="pgl">Trees &amp; Graphs</span><button class="chip pchip" data-tg="21">Trees <span>58</span></button><button class="chip pchip" data-tg="22">BST <span>15</span></button><button class="chip pchip" data-tg="23">Tries <span>7</span></button><button class="chip pchip" data-tg="24">DFS <span>61</span></button><button class="chip pchip" data-tg="25">BFS <span>43</span></button><button class="chip pchip" data-tg="26">Grid / Matrix Traversal <span>9</span></button><button class="chip pchip" data-tg="27">Graphs <span>13</span></button><button class="chip pchip" data-tg="28">Topological Sort <span>4</span></button><button class="chip pchip" data-tg="29">Union Find <span>6</span></button></div><div class="pg"><span class="pgl">Heaps</span><button class="chip pchip" data-tg="32">Heap / Priority Queue <span>21</span></button><button class="chip pchip" data-tg="33">Heap · Top-K <span>7</span></button><button class="chip pchip" data-tg="34">Heap · Two Heaps <span>2</span></button><button class="chip pchip" data-tg="35">Heap · K-way Merge <span>3</span></button></div><div class="pg"><span class="pgl">DP</span><button class="chip pchip" data-tg="36">DP <span>40</span></button><button class="chip pchip" data-tg="37">DP · 1D / Sequence <span>20</span></button><button class="chip pchip" data-tg="38">DP · Knapsack <span>5</span></button><button class="chip pchip" data-tg="39">DP · Strings <span>9</span></button><button class="chip pchip" data-tg="40">DP · Grid <span>1</span></button><button class="chip pchip" data-tg="42">DP · Stock / State Machine <span>1</span></button><button class="chip pchip" data-tg="43">DP · Bitmask <span>1</span></button><button class="chip pchip" data-tg="44">DP · Trees <span>3</span></button></div><div class="pg"><span class="pgl">Advanced</span><button class="chip pchip" data-tg="45">TreeMap / Ordered Set <span>2</span></button><button class="chip pchip" data-tg="46">Segment / Fenwick Tree <span>1</span></button><button class="chip pchip" data-tg="47">Quickselect &amp; Bucket Sort <span>8</span></button><button class="chip pchip" data-tg="48">Divide &amp; Conquer <span>16</span></button><button class="chip pchip" data-tg="49">Randomized <span>1</span></button><button class="chip pchip" data-tg="50">Iterator <span>1</span></button><button class="chip pchip" data-tg="51">Design <span>26</span></button><button class="chip pchip" data-tg="53">SQL <span>5</span></button></div></div><!--/px--></div></header>
-<div class="wrap nonav"><nav><ul><li class="todo-li"><a href="#roi" class="tgh todo-link">Study priorities</a></li><li class="todo-li"><a href="#todo" class="tgh todo-link">Still to solve <span>30</span></a></li><li class="tg" data-g="Notes"><a href="#g-notes" class="tgh">Notes <span>1</span></a><ul><li data-id="p0"><a href="#p0">Rabin-Karp: rolling hash (your note)</a></li></ul></li><li class="tg" data-g="Sliding Window"><a href="#g-sliding-window" class="tgh">Sliding Window <span>18</span></a><ul><li data-id="p1"><a href="#p1">Check If a String Contains All Binary Codes of Size K</a></li><li data-id="p2"><a href="#p2">Find All Anagrams in a String</a></li><li data-id="p3"><a href="#p3">Fruit Into Baskets</a></li><li data-id="p4"><a href="#p4">K Radius Subarray Averages</a></li><li data-id="p5"><a href="#p5">Longest Repeating Character Replacement</a></li><li data-id="p6"><a href="#p6">Longest Subarray of 1&#x27;s After Deleting One Element</a></li><li data-id="p7"><a href="#p7">Longest Substring Without Repeating Characters</a></li><li data-id="p8"><a href="#p8">Max Consecutive Ones II</a></li><li data-id="p9"><a href="#p9">Max Consecutive Ones III</a></li><li data-id="p10"><a href="#p10">Maximum Average Subarray I</a></li><li data-id="p11"><a href="#p11">Maximum Number of Vowels in a Substring of Given Length</a></li><li data-id="p12"><a href="#p12">Maximum Sum of Distinct Subarrays With Length K</a></li><li data-id="p13"><a href="#p13">Minimum Size Subarray Sum</a></li><li data-id="p14"><a href="#p14">Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold</a></li><li data-id="p15"><a href="#p15">Permutation in String</a></li><li data-id="p16"><a href="#p16">Repeated DNA Sequences</a></li><li data-id="p17"><a href="#p17">Subarray Product Less Than K</a></li><li data-id="p18"><a href="#p18">Substrings of Size Three with Distinct Characters</a></li></ul></li><li class="tg" data-g="Two Pointers"><a href="#g-two-pointers" class="tgh">Two Pointers <span>45</span></a><ul><li data-id="p19"><a href="#p19">3Sum</a></li><li data-id="p20"><a href="#p20">3Sum Closest</a></li><li data-id="p21"><a href="#p21">4Sum</a></li><li data-id="p22"><a href="#p22">Apply Operations to an Array</a></li><li data-id="p23"><a href="#p23">Backspace String Compare</a></li><li data-id="p24"><a href="#p24">Container With Most Water</a></li><li data-id="p25"><a href="#p25">Duplicate Zeros</a></li><li data-id="p26"><a href="#p26">Find All K-Distant Indices in an Array</a></li><li data-id="p27"><a href="#p27">Flipping an Image</a></li><li data-id="p28"><a href="#p28">Intersection of Three Sorted Arrays</a></li><li data-id="p29"><a href="#p29">Intersection of Two Linked Lists</a></li><li data-id="p30"><a href="#p30">Is Subsequence</a></li><li data-id="p31"><a href="#p31">Lexicographically Smallest Palindrome</a></li><li data-id="p32"><a href="#p32">Make String a Subsequence Using Cyclic Increments</a></li><li data-id="p33"><a href="#p33">Max Number of K-Sum Pairs</a></li><li data-id="p34"><a href="#p34">Merge Sorted Array</a></li><li data-id="p35"><a href="#p35">Merge Strings Alternately</a></li><li data-id="p36"><a href="#p36">Merge Two 2D Arrays by Summing Values</a></li><li data-id="p37"><a href="#p37">Minimum Length of String After Deleting Similar Ends</a></li><li data-id="p38"><a href="#p38">Move Zeroes</a></li><li data-id="p39"><a href="#p39">Partition Array According to Given Pivot</a></li><li data-id="p40"><a href="#p40">Rearrange Array Elements by Sign</a></li><li data-id="p41"><a href="#p41">Remove Duplicates from Sorted Array</a></li><li data-id="p42"><a href="#p42">Remove Element</a></li><li data-id="p43"><a href="#p43">Reverse Prefix of Word</a></li><li data-id="p44"><a href="#p44">Reverse String</a></li><li data-id="p45"><a href="#p45">Reverse Vowels of a String</a></li><li data-id="p46"><a href="#p46">Reverse Words in a String III</a></li><li data-id="p47"><a href="#p47">Rotate Array</a></li><li data-id="p48"><a href="#p48">Search a 2D Matrix II</a></li><li data-id="p49"><a href="#p49">Sentence Similarity III</a></li><li data-id="p50"><a href="#p50">Shortest Distance to a Character</a></li><li data-id="p51"><a href="#p51">Sort Array By Parity</a></li><li data-id="p52"><a href="#p52">Sort Array By Parity II</a></li><li data-id="p53"><a href="#p53">Sort Colors</a></li><li data-id="p54"><a href="#p54">Squares of a Sorted Array</a></li><li data-id="p55"><a href="#p55">String Compression</a></li><li data-id="p56"><a href="#p56">Swapping Nodes in a Linked List</a></li><li data-id="p57"><a href="#p57">Trapping Rain Water</a></li><li data-id="p58"><a href="#p58">Two Sum II - Input Array Is Sorted</a></li><li data-id="p59"><a href="#p59">Valid Mountain Array</a></li><li data-id="p60"><a href="#p60">Valid Palindrome</a></li><li data-id="p61"><a href="#p61">Valid Palindrome II</a></li><li data-id="p62"><a href="#p62">Valid Word Abbreviation</a></li><li data-id="p63"><a href="#p63">Watering Plants II</a></li></ul></li><li class="tg" data-g="Fast and Slow Pointers"><a href="#g-fast-and-slow-pointers" class="tgh">Fast and Slow Pointers <span>9</span></a><ul><li data-id="p64"><a href="#p64">Delete the Middle Node of a Linked List</a></li><li data-id="p65"><a href="#p65">Find the Duplicate Number</a></li><li data-id="p66"><a href="#p66">Happy Number</a></li><li data-id="p67"><a href="#p67">Linked List Cycle</a></li><li data-id="p68"><a href="#p68">Linked List Cycle II</a></li><li data-id="p69"><a href="#p69">Middle of the Linked List</a></li><li data-id="p70"><a href="#p70">Palindrome Linked List</a></li><li data-id="p71"><a href="#p71">Remove Nth Node From End of List</a></li><li data-id="p72"><a href="#p72">Reorder List</a></li></ul></li><li class="tg" data-g="Prefix Sum"><a href="#g-prefix-sum" class="tgh">Prefix Sum <span>14</span></a><ul><li data-id="p73"><a href="#p73">Count Vowel Strings in Ranges</a></li><li data-id="p74"><a href="#p74">Find Pivot Index</a></li><li data-id="p75"><a href="#p75">Find the Highest Altitude</a></li><li data-id="p76"><a href="#p76">Left and Right Sum Differences</a></li><li data-id="p77"><a href="#p77">Maximum Population Year</a></li><li data-id="p78"><a href="#p78">Maximum Size Subarray Sum Equals k</a></li><li data-id="p79"><a href="#p79">Path Sum III</a></li><li data-id="p80"><a href="#p80">Product of Array Except Self</a></li><li data-id="p81"><a href="#p81">Random Pick with Weight</a></li><li data-id="p82"><a href="#p82">Range Sum Query - Immutable</a></li><li data-id="p83"><a href="#p83">Running Sum of 1d Array</a></li><li data-id="p84"><a href="#p84">Subarray Sum Equals K</a></li><li data-id="p85"><a href="#p85">Sum of Absolute Differences in a Sorted Array</a></li><li data-id="p86"><a href="#p86">Sum of All Odd Length Subarrays</a></li></ul></li><li class="tg" data-g="Hashing"><a href="#g-hashing" class="tgh">Hashing <span>27</span></a><ul><li data-id="p87"><a href="#p87">Check If N and Its Double Exist</a></li><li data-id="p88"><a href="#p88">Contains Duplicate</a></li><li data-id="p89"><a href="#p89">Dot Product of Two Sparse Vectors</a></li><li data-id="p90"><a href="#p90">Find All Duplicates in an Array</a></li><li data-id="p91"><a href="#p91">Find All Numbers Disappeared in an Array</a></li><li data-id="p92"><a href="#p92">Find the Difference of Two Arrays</a></li><li data-id="p93"><a href="#p93">Find Words That Can Be Formed by Characters</a></li><li data-id="p94"><a href="#p94">First Unique Character in a String</a></li><li data-id="p95"><a href="#p95">Group Anagrams</a></li><li data-id="p96"><a href="#p96">How Many Numbers Are Smaller Than the Current Number</a></li><li data-id="p97"><a href="#p97">Intersection of Two Arrays</a></li><li data-id="p98"><a href="#p98">Intersection of Two Arrays II</a></li><li data-id="p99"><a href="#p99">Isomorphic Strings</a></li><li data-id="p100"><a href="#p100">Longest Consecutive Sequence</a></li><li data-id="p101"><a href="#p101">Longest Palindrome</a></li><li data-id="p102"><a href="#p102">Number of Good Pairs</a></li><li data-id="p103"><a href="#p103">Rank Transform of an Array</a></li><li data-id="p104"><a href="#p104">Ransom Note</a></li><li data-id="p105"><a href="#p105">Relative Sort Array</a></li><li data-id="p106"><a href="#p106">Rings and Rods</a></li><li data-id="p107"><a href="#p107">Roman to Integer</a></li><li data-id="p108"><a href="#p108">Two Sum</a></li><li data-id="p109"><a href="#p109">Unique Number of Occurrences</a></li><li data-id="p110"><a href="#p110">Valid Anagram</a></li><li data-id="p111"><a href="#p111">Valid Sudoku</a></li><li data-id="p112"><a href="#p112">Word Pattern</a></li><li data-id="p113"><a href="#p113">X of a Kind in a Deck of Cards</a></li></ul></li><li class="tg" data-g="Recursion Backtracking"><a href="#g-recursion-backtracking" class="tgh">Recursion Backtracking <span>16</span></a><ul><li data-id="p114"><a href="#p114">Combination Sum</a></li><li data-id="p115"><a href="#p115">Combination Sum II</a></li><li data-id="p116"><a href="#p116">Combination Sum III</a></li><li data-id="p117"><a href="#p117">Combinations</a></li><li data-id="p118"><a href="#p118">Generalized Abbreviation</a></li><li data-id="p119"><a href="#p119">Generate Parentheses</a></li><li data-id="p120"><a href="#p120">Letter Case Permutation</a></li><li data-id="p121"><a href="#p121">Letter Combinations of a Phone Number</a></li><li data-id="p122"><a href="#p122">Palindrome Partitioning</a></li><li data-id="p123"><a href="#p123">Partition to K Equal Sum Subsets</a></li><li data-id="p124"><a href="#p124">Permutations</a></li><li data-id="p125"><a href="#p125">Permutations II</a></li><li data-id="p126"><a href="#p126">Subsets</a></li><li data-id="p127"><a href="#p127">Subsets II</a></li><li data-id="p128"><a href="#p128">Sudoku Solver</a></li><li data-id="p129"><a href="#p129">Word Search</a></li></ul></li><li class="tg" data-g="DFS"><a href="#g-dfs" class="tgh">DFS <span>5</span></a><ul><li data-id="p130"><a href="#p130">Flood Fill</a></li><li data-id="p131"><a href="#p131">Keys and Rooms</a></li><li data-id="p132"><a href="#p132">Max Area of Island</a></li><li data-id="p133"><a href="#p133">Number of Islands</a></li><li data-id="p134"><a href="#p134">Pacific Atlantic Water Flow</a></li></ul></li><li class="tg" data-g="BFS"><a href="#g-bfs" class="tgh">BFS <span>3</span></a><ul><li data-id="p135"><a href="#p135">01 Matrix</a></li><li data-id="p136"><a href="#p136">Rotting Oranges</a></li><li data-id="p137"><a href="#p137">Shortest Path in Binary Matrix</a></li></ul></li><li class="tg" data-g="Topological Sort"><a href="#g-topological-sort" class="tgh">Topological Sort <span>4</span></a><ul><li data-id="p138"><a href="#p138">Alien Dictionary</a></li><li data-id="p139"><a href="#p139">Course Schedule</a></li><li data-id="p140"><a href="#p140">Course Schedule II</a></li><li data-id="p141"><a href="#p141">Minimum Height Trees</a></li></ul></li><li class="tg" data-g="Bit Manipulation"><a href="#g-bit-manipulation" class="tgh">Bit Manipulation <span>13</span></a><ul><li data-id="p142"><a href="#p142">Convert a Number to Hexadecimal</a></li><li data-id="p143"><a href="#p143">Counting Bits</a></li><li data-id="p144"><a href="#p144">Divide Two Integers</a></li><li data-id="p145"><a href="#p145">Find the Difference</a></li><li data-id="p146"><a href="#p146">Maximum Product of Word Lengths</a></li><li data-id="p147"><a href="#p147">Missing Number</a></li><li data-id="p148"><a href="#p148">Number of 1 Bits</a></li><li data-id="p149"><a href="#p149">Number of Steps to Reduce a Number to Zero</a></li><li data-id="p150"><a href="#p150">Power of Two</a></li><li data-id="p151"><a href="#p151">Reverse Bits</a></li><li data-id="p152"><a href="#p152">Single Number</a></li><li data-id="p153"><a href="#p153">Single Number III</a></li><li data-id="p154"><a href="#p154">Sum of Two Integers</a></li></ul></li><li class="tg" data-g="Greedy"><a href="#g-greedy" class="tgh">Greedy <span>11</span></a><ul><li data-id="p155"><a href="#p155">Best Time to Buy and Sell Stock</a></li><li data-id="p156"><a href="#p156">Can Place Flowers</a></li><li data-id="p157"><a href="#p157">DI String Match</a></li><li data-id="p158"><a href="#p158">Increasing Triplet Subsequence</a></li><li data-id="p159"><a href="#p159">Integer to Roman</a></li><li data-id="p160"><a href="#p160">Jump Game</a></li><li data-id="p161"><a href="#p161">Largest Merge Of Two Strings</a></li><li data-id="p162"><a href="#p162">Minimum Number of Operations to Convert Time</a></li><li data-id="p163"><a href="#p163">Partition Labels</a></li><li data-id="p164"><a href="#p164">Separate Black and White Balls</a></li><li data-id="p165"><a href="#p165">Task Scheduler</a></li></ul></li><li class="tg" data-g="Intervals"><a href="#g-intervals" class="tgh">Intervals <span>7</span></a><ul><li data-id="p166"><a href="#p166">Insert Interval</a></li><li data-id="p167"><a href="#p167">Interval List Intersections</a></li><li data-id="p168"><a href="#p168">Meeting Rooms</a></li><li data-id="p169"><a href="#p169">Meeting Rooms II</a></li><li data-id="p170"><a href="#p170">Merge Intervals</a></li><li data-id="p171"><a href="#p171">Minimum Number of Arrows to Burst Balloons</a></li><li data-id="p172"><a href="#p172">Non-overlapping Intervals</a></li></ul></li><li class="tg" data-g="Binary Search"><a href="#g-binary-search" class="tgh">Binary Search <span>25</span></a><ul><li data-id="p173"><a href="#p173">Binary Search</a></li><li data-id="p174"><a href="#p174">Capacity To Ship Packages Within D Days</a></li><li data-id="p175"><a href="#p175">Count Negative Numbers in a Sorted Matrix</a></li><li data-id="p176"><a href="#p176">Find First and Last Position of Element in Sorted Array</a></li><li data-id="p177"><a href="#p177">Find K Closest Elements</a></li><li data-id="p178"><a href="#p178">Find Minimum in Rotated Sorted Array</a></li><li data-id="p179"><a href="#p179">Find Peak Element</a></li><li data-id="p180"><a href="#p180">Find Smallest Common Element in All Rows</a></li><li data-id="p181"><a href="#p181">Find Smallest Letter Greater Than Target</a></li><li data-id="p182"><a href="#p182">First Bad Version</a></li><li data-id="p183"><a href="#p183">Koko Eating Bananas</a></li><li data-id="p184"><a href="#p184">Kth Missing Positive Number</a></li><li data-id="p185"><a href="#p185">Kth Smallest Element in a Sorted Matrix</a></li><li data-id="p186"><a href="#p186">Median of Two Sorted Arrays</a></li><li data-id="p187"><a href="#p187">Peak Index in a Mountain Array</a></li><li data-id="p188"><a href="#p188">Search a 2D Matrix</a></li><li data-id="p189"><a href="#p189">Search in a Sorted Array of Unknown Size</a></li><li data-id="p190"><a href="#p190">Search in Rotated Sorted Array</a></li><li data-id="p191"><a href="#p191">Search in Rotated Sorted Array II</a></li><li data-id="p192"><a href="#p192">Search Insert Position</a></li><li data-id="p193"><a href="#p193">Single Element in a Sorted Array</a></li><li data-id="p194"><a href="#p194">Split Array Largest Sum</a></li><li data-id="p195"><a href="#p195">Sqrt(x)</a></li><li data-id="p196"><a href="#p196">Time Based Key-Value Store</a></li><li data-id="p197"><a href="#p197">Valid Perfect Square</a></li></ul></li><li class="tg" data-g="DP"><a href="#g-dp" class="tgh">DP <span>24</span></a><ul><li data-id="p198"><a href="#p198">Climbing Stairs</a></li><li data-id="p199"><a href="#p199">Coin Change</a></li><li data-id="p200"><a href="#p200">Combination Sum IV</a></li><li data-id="p201"><a href="#p201">Decode Ways</a></li><li data-id="p202"><a href="#p202">Edit Distance</a></li><li data-id="p203"><a href="#p203">Fibonacci Number</a></li><li data-id="p204"><a href="#p204">House Robber</a></li><li data-id="p205"><a href="#p205">House Robber II</a></li><li data-id="p206"><a href="#p206">Longest Common Subsequence</a></li><li data-id="p207"><a href="#p207">Longest Increasing Subsequence</a></li><li data-id="p208"><a href="#p208">Longest Palindromic Substring</a></li><li data-id="p209"><a href="#p209">Maximum Product Subarray</a></li><li data-id="p210"><a href="#p210">Maximum Subarray</a></li><li data-id="p211"><a href="#p211">Min Cost Climbing Stairs</a></li><li data-id="p212"><a href="#p212">Number of Longest Increasing Subsequence</a></li><li data-id="p213"><a href="#p213">Palindromic Substrings</a></li><li data-id="p214"><a href="#p214">Partition Equal Subset Sum</a></li><li data-id="p215"><a href="#p215">Pascal&#x27;s Triangle</a></li><li data-id="p216"><a href="#p216">Pascal&#x27;s Triangle II</a></li><li data-id="p217"><a href="#p217">Shortest Common Supersequence</a></li><li data-id="p218"><a href="#p218">Target Sum</a></li><li data-id="p219"><a href="#p219">Triangle</a></li><li data-id="p220"><a href="#p220">Unique Paths</a></li><li data-id="p221"><a href="#p221">Word Break</a></li></ul></li><li class="tg" data-g="Priority Queue"><a href="#g-priority-queue" class="tgh">Priority Queue <span>15</span></a><ul><li data-id="p222"><a href="#p222">Find K Pairs with Smallest Sums</a></li><li data-id="p223"><a href="#p223">Find Median from Data Stream</a></li><li data-id="p224"><a href="#p224">Find Subsequence of Length K With the Largest Sum</a></li><li data-id="p225"><a href="#p225">Furthest Building You Can Reach</a></li><li data-id="p226"><a href="#p226">K Closest Points to Origin</a></li><li data-id="p227"><a href="#p227">Kth Largest Element in a Stream</a></li><li data-id="p228"><a href="#p228">Kth Largest Element in an Array</a></li><li data-id="p229"><a href="#p229">Last Stone Weight</a></li><li data-id="p230"><a href="#p230">Merge k Sorted Lists</a></li><li data-id="p231"><a href="#p231">Minimum Cost to Connect Sticks</a></li><li data-id="p232"><a href="#p232">Reorganize String</a></li><li data-id="p233"><a href="#p233">Sliding Window Median</a></li><li data-id="p234"><a href="#p234">Sort Characters By Frequency</a></li><li data-id="p235"><a href="#p235">The K Weakest Rows in a Matrix</a></li><li data-id="p236"><a href="#p236">Top K Frequent Elements</a></li></ul></li><li class="tg" data-g="Trees"><a href="#g-trees" class="tgh">Trees <span>56</span></a><ul><li data-id="p237"><a href="#p237">All Nodes Distance K in Binary Tree</a></li><li data-id="p238"><a href="#p238">Average of Levels in Binary Tree</a></li><li data-id="p239"><a href="#p239">Balanced Binary Tree</a></li><li data-id="p240"><a href="#p240">Binary Search Tree Iterator</a></li><li data-id="p241"><a href="#p241">Binary Tree Level Order Traversal</a></li><li data-id="p242"><a href="#p242">Binary Tree Level Order Traversal II</a></li><li data-id="p243"><a href="#p243">Binary Tree Maximum Path Sum</a></li><li data-id="p244"><a href="#p244">Binary Tree Paths</a></li><li data-id="p245"><a href="#p245">Binary Tree Postorder Traversal</a></li><li data-id="p246"><a href="#p246">Binary Tree Preorder Traversal</a></li><li data-id="p247"><a href="#p247">Binary Tree Right Side View</a></li><li data-id="p248"><a href="#p248">Binary Tree Zigzag Level Order Traversal</a></li><li data-id="p249"><a href="#p249">Boundary of Binary Tree</a></li><li data-id="p250"><a href="#p250">Closest Binary Search Tree Value</a></li><li data-id="p251"><a href="#p251">Construct Binary Tree from Inorder and Postorder Traversal</a></li><li data-id="p252"><a href="#p252">Construct Binary Tree from Preorder and Inorder Traversal</a></li><li data-id="p253"><a href="#p253">Convert Sorted Array to Binary Search Tree</a></li><li data-id="p254"><a href="#p254">Delete Node in a BST</a></li><li data-id="p255"><a href="#p255">Diameter of Binary Tree</a></li><li data-id="p256"><a href="#p256">Evaluate Boolean Binary Tree</a></li><li data-id="p257"><a href="#p257">Find Leaves of Binary Tree</a></li><li data-id="p258"><a href="#p258">Find Mode in Binary Search Tree</a></li><li data-id="p259"><a href="#p259">Insert into a Binary Search Tree</a></li><li data-id="p260"><a href="#p260">Invert Binary Tree</a></li><li data-id="p261"><a href="#p261">Kth Smallest Element in a BST</a></li><li data-id="p262"><a href="#p262">Lowest Common Ancestor of a Binary Tree</a></li><li data-id="p263"><a href="#p263">Lowest Common Ancestor of a Binary Tree II</a></li><li data-id="p264"><a href="#p264">Maximum Binary Tree</a></li><li data-id="p265"><a href="#p265">Maximum Depth of Binary Tree</a></li><li data-id="p266"><a href="#p266">Maximum Depth of N-ary Tree</a></li><li data-id="p267"><a href="#p267">Maximum Width of Binary Tree</a></li><li data-id="p268"><a href="#p268">Merge Two Binary Trees</a></li><li data-id="p269"><a href="#p269">Minimum Absolute Difference in BST</a></li><li data-id="p270"><a href="#p270">Minimum Depth of Binary Tree</a></li><li data-id="p271"><a href="#p271">Minimum Distance Between BST Nodes</a></li><li data-id="p272"><a href="#p272">N-ary Tree Level Order Traversal</a></li><li data-id="p273"><a href="#p273">N-ary Tree Postorder Traversal</a></li><li data-id="p274"><a href="#p274">N-ary Tree Preorder Traversal</a></li><li data-id="p275"><a href="#p275">Path Sum</a></li><li data-id="p276"><a href="#p276">Path Sum II</a></li><li data-id="p277"><a href="#p277">Path Sum IV</a></li><li data-id="p278"><a href="#p278">Populating Next Right Pointers in Each Node</a></li><li data-id="p279"><a href="#p279">Populating Next Right Pointers in Each Node II</a></li><li data-id="p280"><a href="#p280">Same Tree</a></li><li data-id="p281"><a href="#p281">Search in a Binary Search Tree</a></li><li data-id="p282"><a href="#p282">Serialize and Deserialize Binary Tree</a></li><li data-id="p283"><a href="#p283">Serialize and Deserialize BST</a></li><li data-id="p284"><a href="#p284">Split BST</a></li><li data-id="p285"><a href="#p285">Subtree of Another Tree</a></li><li data-id="p286"><a href="#p286">Sum of Root To Leaf Binary Numbers</a></li><li data-id="p287"><a href="#p287">Sum Root to Leaf Numbers</a></li><li data-id="p288"><a href="#p288">Symmetric Tree</a></li><li data-id="p289"><a href="#p289">Two Sum IV - Input is a BST</a></li><li data-id="p290"><a href="#p290">Univalued Binary Tree</a></li><li data-id="p291"><a href="#p291">Validate Binary Search Tree</a></li><li data-id="p292"><a href="#p292">Vertical Order Traversal of a Binary Tree</a></li></ul></li><li class="tg" data-g="Graphs"><a href="#g-graphs" class="tgh">Graphs <span>4</span></a><ul><li data-id="p293"><a href="#p293">Clone Graph</a></li><li data-id="p294"><a href="#p294">Find the Celebrity</a></li><li data-id="p295"><a href="#p295">Find the Town Judge</a></li><li data-id="p296"><a href="#p296">Minimum Number of Vertices to Reach All Nodes</a></li></ul></li><li class="tg" data-g="Union Find"><a href="#g-union-find" class="tgh">Union Find <span>3</span></a><ul><li data-id="p297"><a href="#p297">Find if Path Exists in Graph</a></li><li data-id="p298"><a href="#p298">Graph Valid Tree</a></li><li data-id="p299"><a href="#p299">Number of Connected Components in an Undirected Graph</a></li></ul></li><li class="tg" data-g="Tries"><a href="#g-tries" class="tgh">Tries <span>5</span></a><ul><li data-id="p300"><a href="#p300">Design Add and Search Words Data Structure</a></li><li data-id="p301"><a href="#p301">Implement Trie (Prefix Tree)</a></li><li data-id="p302"><a href="#p302">Index Pairs of a String</a></li><li data-id="p303"><a href="#p303">Maximum XOR of Two Numbers in an Array</a></li><li data-id="p304"><a href="#p304">Word Search II</a></li></ul></li><li class="tg" data-g="Monotonic Queue-Stack"><a href="#g-monotonic-queue-stack" class="tgh">Monotonic Queue-Stack <span>5</span></a><ul><li data-id="p305"><a href="#p305">Largest Rectangle in Histogram</a></li><li data-id="p306"><a href="#p306">Next Greater Element I</a></li><li data-id="p307"><a href="#p307">Next Greater Element II</a></li><li data-id="p308"><a href="#p308">Next Greater Node In Linked List</a></li><li data-id="p309"><a href="#p309">Sliding Window Maximum</a></li></ul></li><li class="tg" data-g="Stack"><a href="#g-stack" class="tgh">Stack <span>19</span></a><ul><li data-id="p310"><a href="#p310">Asteroid Collision</a></li><li data-id="p311"><a href="#p311">Baseball Game</a></li><li data-id="p312"><a href="#p312">Basic Calculator II</a></li><li data-id="p313"><a href="#p313">Basic Calculator II</a></li><li data-id="p314"><a href="#p314">Basic Calculator III</a></li><li data-id="p315"><a href="#p315">Decode String</a></li><li data-id="p316"><a href="#p316">Evaluate Reverse Polish Notation</a></li><li data-id="p317"><a href="#p317">Implement Queue using Stacks</a></li><li data-id="p318"><a href="#p318">Implement Stack using Queues</a></li><li data-id="p319"><a href="#p319">Min Stack</a></li><li data-id="p320"><a href="#p320">Minimum Add to Make Parentheses Valid</a></li><li data-id="p321"><a href="#p321">Minimum Insertions to Balance a Parentheses String</a></li><li data-id="p322"><a href="#p322">Minimum Remove to Make Valid Parentheses</a></li><li data-id="p323"><a href="#p323">Remove All Adjacent Duplicates In String</a></li><li data-id="p324"><a href="#p324">Remove All Adjacent Duplicates in String II</a></li><li data-id="p325"><a href="#p325">Remove Outermost Parentheses</a></li><li data-id="p326"><a href="#p326">Reverse Substrings Between Each Pair of Parentheses</a></li><li data-id="p327"><a href="#p327">Simplify Path</a></li><li data-id="p328"><a href="#p328">Valid Parentheses</a></li></ul></li><li class="tg" data-g="Linked List"><a href="#g-linked-list" class="tgh">Linked List <span>20</span></a><ul><li data-id="p329"><a href="#p329">Add Two Numbers</a></li><li data-id="p330"><a href="#p330">Add Two Numbers II</a></li><li data-id="p331"><a href="#p331">Add Two Polynomials Represented as Linked Lists</a></li><li data-id="p332"><a href="#p332">Copy List with Random Pointer</a></li><li data-id="p333"><a href="#p333">Delete Node in a Linked List</a></li><li data-id="p334"><a href="#p334">Flatten a Multilevel Doubly Linked List</a></li><li data-id="p335"><a href="#p335">Insert into a Sorted Circular Linked List</a></li><li data-id="p336"><a href="#p336">Insertion Sort List</a></li><li data-id="p337"><a href="#p337">Merge Two Sorted Lists</a></li><li data-id="p338"><a href="#p338">Odd Even Linked List</a></li><li data-id="p339"><a href="#p339">Print Immutable Linked List in Reverse</a></li><li data-id="p340"><a href="#p340">Remove Duplicates from Sorted List</a></li><li data-id="p341"><a href="#p341">Remove Duplicates from Sorted List II</a></li><li data-id="p342"><a href="#p342">Remove Linked List Elements</a></li><li data-id="p343"><a href="#p343">Reverse Linked List</a></li><li data-id="p344"><a href="#p344">Reverse Linked List II</a></li><li data-id="p345"><a href="#p345">Reverse Nodes in k-Group</a></li><li data-id="p346"><a href="#p346">Rotate List</a></li><li data-id="p347"><a href="#p347">Sort List</a></li><li data-id="p348"><a href="#p348">Swap Nodes in Pairs</a></li></ul></li><li class="tg" data-g="Design"><a href="#g-design" class="tgh">Design <span>12</span></a><ul><li data-id="p349"><a href="#p349">Design Browser History</a></li><li data-id="p350"><a href="#p350">Design HashMap</a></li><li data-id="p351"><a href="#p351">Design HashSet</a></li><li data-id="p352"><a href="#p352">Design Linked List</a></li><li data-id="p353"><a href="#p353">Design Skiplist</a></li><li data-id="p354"><a href="#p354">LFU Cache</a></li><li data-id="p355"><a href="#p355">Logger Rate Limiter</a></li><li data-id="p356"><a href="#p356">LRU Cache</a></li><li data-id="p357"><a href="#p357">Max Stack</a></li><li data-id="p358"><a href="#p358">Maximum Frequency Stack</a></li><li data-id="p359"><a href="#p359">Moving Average from Data Stream</a></li><li data-id="p360"><a href="#p360">Two Sum III - Data structure design</a></li></ul></li><li class="tg" data-g="Arrays, Strings &amp; Math"><a href="#g-arrays-strings-math" class="tgh">Arrays, Strings &amp; Math <span>53</span></a><ul><li data-id="p361"><a href="#p361">Add Binary</a></li><li data-id="p362"><a href="#p362">Add Strings</a></li><li data-id="p363"><a href="#p363">Add Two Integers</a></li><li data-id="p364"><a href="#p364">Build Array from Permutation</a></li><li data-id="p365"><a href="#p365">Concatenation of Array</a></li><li data-id="p366"><a href="#p366">Convert 1D Array Into 2D Array</a></li><li data-id="p367"><a href="#p367">Count Binary Substrings</a></li><li data-id="p368"><a href="#p368">Counting Words With a Given Prefix</a></li><li data-id="p369"><a href="#p369">Decompress Run-Length Encoded List</a></li><li data-id="p370"><a href="#p370">Defanging an IP Address</a></li><li data-id="p371"><a href="#p371">Encode and Decode Strings</a></li><li data-id="p372"><a href="#p372">Excel Sheet Column Number</a></li><li data-id="p373"><a href="#p373">Excel Sheet Column Title</a></li><li data-id="p374"><a href="#p374">Find Numbers with Even Number of Digits</a></li><li data-id="p375"><a href="#p375">Find Target Indices After Sorting Array</a></li><li data-id="p376"><a href="#p376">Find the Index of the First Occurrence in a String</a></li><li data-id="p377"><a href="#p377">Find the Winner of the Circular Game</a></li><li data-id="p378"><a href="#p378">Find Winner on a Tic Tac Toe Game</a></li><li data-id="p379"><a href="#p379">Fizz Buzz</a></li><li data-id="p380"><a href="#p380">Greatest Common Divisor of Strings</a></li><li data-id="p381"><a href="#p381">Height Checker</a></li><li data-id="p382"><a href="#p382">Island Perimeter</a></li><li data-id="p383"><a href="#p383">Kids With the Greatest Number of Candies</a></li><li data-id="p384"><a href="#p384">Longest Common Prefix</a></li><li data-id="p385"><a href="#p385">Majority Element</a></li><li data-id="p386"><a href="#p386">Max Consecutive Ones</a></li><li data-id="p387"><a href="#p387">Missing Ranges</a></li><li data-id="p388"><a href="#p388">Multiply Strings</a></li><li data-id="p389"><a href="#p389">Next Greater Element III</a></li><li data-id="p390"><a href="#p390">Next Permutation</a></li><li data-id="p391"><a href="#p391">Number of Days Between Two Dates</a></li><li data-id="p392"><a href="#p392">Palindrome Number</a></li><li data-id="p393"><a href="#p393">Plus One</a></li><li data-id="p394"><a href="#p394">Pow(x, n)</a></li><li data-id="p395"><a href="#p395">Rearrange Spaces Between Words</a></li><li data-id="p396"><a href="#p396">Repeated Substring Pattern</a></li><li data-id="p397"><a href="#p397">Replace Elements with Greatest Element on Right Side</a></li><li data-id="p398"><a href="#p398">Reshape the Matrix</a></li><li data-id="p399"><a href="#p399">Reverse Integer</a></li><li data-id="p400"><a href="#p400">Rotate Image</a></li><li data-id="p401"><a href="#p401">Set Matrix Zeroes</a></li><li data-id="p402"><a href="#p402">Shuffle String</a></li><li data-id="p403"><a href="#p403">Sign of the Product of an Array</a></li><li data-id="p404"><a href="#p404">Sort an Array</a></li><li data-id="p405"><a href="#p405">Spiral Matrix</a></li><li data-id="p406"><a href="#p406">Spiral Matrix II</a></li><li data-id="p407"><a href="#p407">String Compression III</a></li><li data-id="p408"><a href="#p408">String to Integer (atoi)</a></li><li data-id="p409"><a href="#p409">Student Attendance Record I</a></li><li data-id="p410"><a href="#p410">Summary Ranges</a></li><li data-id="p411"><a href="#p411">Third Maximum Number</a></li><li data-id="p412"><a href="#p412">Toeplitz Matrix</a></li><li data-id="p413"><a href="#p413">Zigzag Conversion</a></li></ul></li><li class="tg" data-g="Database / SQL"><a href="#g-database-sql" class="tgh">Database / SQL <span>5</span></a><ul><li data-id="p414"><a href="#p414">Big Countries</a></li><li data-id="p415"><a href="#p415">Combine Two Tables</a></li><li data-id="p416"><a href="#p416">Customer Placing the Largest Number of Orders</a></li><li data-id="p417"><a href="#p417">Find Total Time Spent by Each Employee</a></li><li data-id="p418"><a href="#p418">Recyclable and Low Fat Products</a></li></ul></li><li class="tg" data-g="JavaScript"><a href="#g-javascript" class="tgh">JavaScript <span>2</span></a><ul><li data-id="p419"><a href="#p419">Flatten Deeply Nested Array</a></li><li data-id="p420"><a href="#p420">Join Two Arrays by ID</a></li></ul></li></ul></nav><main><details id="roi" class="todo-sec fold"><summary><h2>Study priorities <span>interview ROI by pattern vs. problems you have solved</span></h2></summary>
-<div class="roi"><div class="rt"><div class="rtn" style="color:#1f7a5c">Highest ROI</div><a class="rr" href="#g-dfs"><span class="rl">DFS</span><span class="rb"><span style="width:9%;background:#1f7a5c"></span></span><span class="rv">5</span></a><a class="rr" href="#g-bfs"><span class="rl">BFS</span><span class="rb"><span style="width:5%;background:#1f7a5c"></span></span><span class="rv">3</span></a><a class="rr" href="#g-two-pointers"><span class="rl">Two Pointers</span><span class="rb"><span style="width:80%;background:#1f7a5c"></span></span><span class="rv">45</span></a><a class="rr" href="#g-trees"><span class="rl">Trees<sup>*</sup></span><span class="rb"><span style="width:100%;background:#1f7a5c"></span></span><span class="rv">56</span></a><a class="rr" href="#g-fast-and-slow-pointers"><span class="rl">Fast and Slow Pointers<sup>*</sup></span><span class="rb"><span style="width:16%;background:#1f7a5c"></span></span><span class="rv">9</span></a><a class="rr" href="#g-sliding-window"><span class="rl">Sliding Window<sup>*</sup></span><span class="rb"><span style="width:32%;background:#1f7a5c"></span></span><span class="rv">18</span></a></div><div class="rt"><div class="rtn" style="color:#3d8f6f">Very high ROI</div><a class="rr" href="#g-hashing"><span class="rl">Hashing</span><span class="rb"><span style="width:48%;background:#3d8f6f"></span></span><span class="rv">27</span></a><a class="rr" href="#g-linked-list"><span class="rl">Linked List</span><span class="rb"><span style="width:36%;background:#3d8f6f"></span></span><span class="rv">20</span></a><a class="rr" href="#g-stack"><span class="rl">Stack</span><span class="rb"><span style="width:34%;background:#3d8f6f"></span></span><span class="rv">19</span></a><a class="rr" href="#g-arrays-strings-math"><span class="rl">Arrays, Strings &amp; Math</span><span class="rb"><span style="width:95%;background:#3d8f6f"></span></span><span class="rv">53</span></a><a class="rr" href="#g-binary-search"><span class="rl">Binary Search<sup>*</sup></span><span class="rb"><span style="width:45%;background:#3d8f6f"></span></span><span class="rv">25</span></a><a class="rr" href="#g-prefix-sum"><span class="rl">Prefix Sum<sup>*</sup></span><span class="rb"><span style="width:25%;background:#3d8f6f"></span></span><span class="rv">14</span></a><a class="rr" href="#g-design"><span class="rl">Design<sup>*</sup></span><span class="rb"><span style="width:21%;background:#3d8f6f"></span></span><span class="rv">12</span></a></div><div class="rt"><div class="rtn" style="color:#c08a2a">Medium ROI</div><a class="rr" href="#g-priority-queue"><span class="rl">Priority Queue</span><span class="rb"><span style="width:27%;background:#c08a2a"></span></span><span class="rv">15</span></a><a class="rr" href="#g-monotonic-queue-stack"><span class="rl">Monotonic Queue-Stack<sup>*</sup></span><span class="rb"><span style="width:9%;background:#c08a2a"></span></span><span class="rv">5</span></a><a class="rr" href="#g-recursion-backtracking"><span class="rl">Recursion Backtracking<sup>*</sup></span><span class="rb"><span style="width:29%;background:#c08a2a"></span></span><span class="rv">16</span></a><a class="rr" href="#g-intervals"><span class="rl">Intervals<sup>*</sup></span><span class="rb"><span style="width:12%;background:#c08a2a"></span></span><span class="rv">7</span></a><a class="rr" href="#g-graphs"><span class="rl">Graphs<sup>*</sup></span><span class="rb"><span style="width:7%;background:#c08a2a"></span></span><span class="rv">4</span></a><a class="rr" href="#g-topological-sort"><span class="rl">Topological Sort<sup>*</sup></span><span class="rb"><span style="width:7%;background:#c08a2a"></span></span><span class="rv">4</span></a></div><div class="rt"><div class="rtn" style="color:#a86a3a">Secondary ROI</div><a class="rr" href="#g-tries"><span class="rl">Tries</span><span class="rb"><span style="width:9%;background:#a86a3a"></span></span><span class="rv">5</span></a><a class="rr" href="#g-union-find"><span class="rl">Union Find</span><span class="rb"><span style="width:5%;background:#a86a3a"></span></span><span class="rv">3</span></a></div><div class="rt"><div class="rtn" style="color:#a0524a">Low ROI</div><a class="rr" href="#g-greedy"><span class="rl">Greedy</span><span class="rb"><span style="width:20%;background:#a0524a"></span></span><span class="rv">11</span></a><a class="rr" href="#g-dp"><span class="rl">DP</span><span class="rb"><span style="width:43%;background:#a0524a"></span></span><span class="rv">24</span></a><a class="rr" href="#g-bit-manipulation"><span class="rl">Bit Manipulation<sup>*</sup></span><span class="rb"><span style="width:23%;background:#a0524a"></span></span><span class="rv">13</span></a></div></div>
-<p class="note">Tiers follow the qualitative ROI ranking in <a href="https://algo.monster/problems/stats" target="_blank" rel="noopener">AlgoMonster's interview problem stats</a>: DFS, BFS and two pointers highest; core data structures very high; heaps medium; tries and union-find secondary; greedy and DP low (DP matters more at Google). Patterns marked <sup>*</sup> are not named in that ranking, so their tier is an estimate. Bars show how many of your 420 accepted problems fall in each pattern. This chart is drawn for this file, not copied from AlgoMonster.</p></details><details id="todo" class="todo-sec fold"><summary><h2>Still to solve <span>NeetCode 150: 120/150 · Blind 75: 73/75</span></h2></summary><p class="note">Tick a problem off as you solve it; ticks are saved in this browser. Once it is accepted on LeetCode, it will appear in the main list the next time the file is rebuilt.</p><table><tr><td class="cat">Sliding Window <span>5/6</span></td><td><label class="todo"><input type="checkbox" data-k="minimum-window-substring"><a href="https://leetcode.com/problems/minimum-window-substring/" target="_blank" rel="noopener">Minimum Window Substring</a><span class="bd b75">Blind 75</span></label></td></tr><tr><td class="cat">Stack <span>5/7</span></td><td><label class="todo"><input type="checkbox" data-k="daily-temperatures"><a href="https://leetcode.com/problems/daily-temperatures/" target="_blank" rel="noopener">Daily Temperatures</a></label><label class="todo"><input type="checkbox" data-k="car-fleet"><a href="https://leetcode.com/problems/car-fleet/" target="_blank" rel="noopener">Car Fleet</a></label></td></tr><tr><td class="cat">Trees <span>13/15</span></td><td><label class="todo"><input type="checkbox" data-k="lowest-common-ancestor-of-a-binary-search-tree"><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/" target="_blank" rel="noopener">Lowest Common Ancestor of a Binary Search Tree</a><span class="bd b75">Blind 75</span></label><label class="todo"><input type="checkbox" data-k="count-good-nodes-in-binary-tree"><a href="https://leetcode.com/problems/count-good-nodes-in-binary-tree/" target="_blank" rel="noopener">Count Good Nodes in Binary Tree</a></label></td></tr><tr><td class="cat">Heap / Priority Queue <span>6/7</span></td><td><label class="todo"><input type="checkbox" data-k="design-twitter"><a href="https://leetcode.com/problems/design-twitter/" target="_blank" rel="noopener">Design Twitter</a></label></td></tr><tr><td class="cat">Backtracking <span>8/9</span></td><td><label class="todo"><input type="checkbox" data-k="n-queens"><a href="https://leetcode.com/problems/n-queens/" target="_blank" rel="noopener">N-Queens</a></label></td></tr><tr><td class="cat">Graphs <span>9/13</span></td><td><label class="todo"><input type="checkbox" data-k="surrounded-regions"><a href="https://leetcode.com/problems/surrounded-regions/" target="_blank" rel="noopener">Surrounded Regions</a></label><label class="todo"><input type="checkbox" data-k="walls-and-gates"><a href="https://leetcode.com/problems/walls-and-gates/" target="_blank" rel="noopener">Walls and Gates</a></label><label class="todo"><input type="checkbox" data-k="redundant-connection"><a href="https://leetcode.com/problems/redundant-connection/" target="_blank" rel="noopener">Redundant Connection</a></label><label class="todo"><input type="checkbox" data-k="word-ladder"><a href="https://leetcode.com/problems/word-ladder/" target="_blank" rel="noopener">Word Ladder</a></label></td></tr><tr><td class="cat">Advanced Graphs <span>1/6</span></td><td><label class="todo"><input type="checkbox" data-k="reconstruct-itinerary"><a href="https://leetcode.com/problems/reconstruct-itinerary/" target="_blank" rel="noopener">Reconstruct Itinerary</a></label><label class="todo"><input type="checkbox" data-k="min-cost-to-connect-all-points"><a href="https://leetcode.com/problems/min-cost-to-connect-all-points/" target="_blank" rel="noopener">Min Cost to Connect All Points</a></label><label class="todo"><input type="checkbox" data-k="network-delay-time"><a href="https://leetcode.com/problems/network-delay-time/" target="_blank" rel="noopener">Network Delay Time</a></label><label class="todo"><input type="checkbox" data-k="swim-in-rising-water"><a href="https://leetcode.com/problems/swim-in-rising-water/" target="_blank" rel="noopener">Swim in Rising Water</a></label><label class="todo"><input type="checkbox" data-k="cheapest-flights-within-k-stops"><a href="https://leetcode.com/problems/cheapest-flights-within-k-stops/" target="_blank" rel="noopener">Cheapest Flights Within K Stops</a></label></td></tr><tr><td class="cat">2-D DP <span>4/11</span></td><td><label class="todo"><input type="checkbox" data-k="best-time-to-buy-and-sell-stock-with-cooldown"><a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/" target="_blank" rel="noopener">Best Time to Buy and Sell Stock with Cooldown</a></label><label class="todo"><input type="checkbox" data-k="coin-change-ii"><a href="https://leetcode.com/problems/coin-change-ii/" target="_blank" rel="noopener">Coin Change II</a></label><label class="todo"><input type="checkbox" data-k="interleaving-string"><a href="https://leetcode.com/problems/interleaving-string/" target="_blank" rel="noopener">Interleaving String</a></label><label class="todo"><input type="checkbox" data-k="longest-increasing-path-in-a-matrix"><a href="https://leetcode.com/problems/longest-increasing-path-in-a-matrix/" target="_blank" rel="noopener">Longest Increasing Path in a Matrix</a></label><label class="todo"><input type="checkbox" data-k="distinct-subsequences"><a href="https://leetcode.com/problems/distinct-subsequences/" target="_blank" rel="noopener">Distinct Subsequences</a></label><label class="todo"><input type="checkbox" data-k="burst-balloons"><a href="https://leetcode.com/problems/burst-balloons/" target="_blank" rel="noopener">Burst Balloons</a></label><label class="todo"><input type="checkbox" data-k="regular-expression-matching"><a href="https://leetcode.com/problems/regular-expression-matching/" target="_blank" rel="noopener">Regular Expression Matching</a></label></td></tr><tr><td class="cat">Greedy <span>3/8</span></td><td><label class="todo"><input type="checkbox" data-k="jump-game-ii"><a href="https://leetcode.com/problems/jump-game-ii/" target="_blank" rel="noopener">Jump Game II</a></label><label class="todo"><input type="checkbox" data-k="gas-station"><a href="https://leetcode.com/problems/gas-station/" target="_blank" rel="noopener">Gas Station</a></label><label class="todo"><input type="checkbox" data-k="hand-of-straights"><a href="https://leetcode.com/problems/hand-of-straights/" target="_blank" rel="noopener">Hand of Straights</a></label><label class="todo"><input type="checkbox" data-k="merge-triplets-to-form-target-triplet"><a href="https://leetcode.com/problems/merge-triplets-to-form-target-triplet/" target="_blank" rel="noopener">Merge Triplets to Form Target Triplet</a></label><label class="todo"><input type="checkbox" data-k="valid-parenthesis-string"><a href="https://leetcode.com/problems/valid-parenthesis-string/" target="_blank" rel="noopener">Valid Parenthesis String</a></label></td></tr><tr><td class="cat">Intervals <span>5/6</span></td><td><label class="todo"><input type="checkbox" data-k="minimum-interval-to-include-each-query"><a href="https://leetcode.com/problems/minimum-interval-to-include-each-query/" target="_blank" rel="noopener">Minimum Interval to Include Each Query</a></label></td></tr><tr><td class="cat">Math &amp; Geometry <span>7/8</span></td><td><label class="todo"><input type="checkbox" data-k="detect-squares"><a href="https://leetcode.com/problems/detect-squares/" target="_blank" rel="noopener">Detect Squares</a></label></td></tr></table></details><section id="g-notes" data-g="Notes"><h2>Notes <span>1</span></h2><details class="card" id="p0" data-g="Notes" data-l="" data-s="rabin-karp: rolling hash (your note) horner descending powers"><summary><span class="t">Rabin-Karp: rolling hash (your note)</span><span class="pill">Notes</span></summary><div class="body"><div class="desc"><p class="solh">Version 2 · descending powers (Horner) — preferred</p><p>Weight the window as c0·p^(m-1) + … + c(m-1)·p^0. Slide: subtract leading·p^(m-1), multiply by p, add trailing. No modular inverse, hashes compare directly, <code>regionMatches</code> avoids substring allocation, and using the raw char with base 131 works for any text (not just a–z). Average O(n+m); worst case O(n·m) when there are many true matches (e.g. "aaa" in "aaaa…").</p><pre>// Preferred: descending powers (Horner) — no modular inverse needed
+<div class="chips"><button class="chip lchip" data-l="b75">Blind 75 <span>73</span></button><button class="chip lchip" data-l="nc150">NeetCode 150 <span>120</span></button><span class="sep"></span><button class="chip" data-g="Notes">Notes <span>1</span></button><button class="chip" data-g="Sliding Window">Sliding Window <span>18</span></button><button class="chip" data-g="Two Pointers">Two Pointers <span>45</span></button><button class="chip" data-g="Fast and Slow Pointers">Fast and Slow Pointers <span>9</span></button><button class="chip" data-g="Prefix Sum">Prefix Sum <span>14</span></button><button class="chip" data-g="Hashing">Hashing <span>27</span></button><button class="chip" data-g="Recursion Backtracking">Recursion Backtracking <span>16</span></button><button class="chip" data-g="DFS">DFS <span>5</span></button><button class="chip" data-g="BFS">BFS <span>3</span></button><button class="chip" data-g="Topological Sort">Topological Sort <span>4</span></button><button class="chip" data-g="Bit Manipulation">Bit Manipulation <span>13</span></button><button class="chip" data-g="Greedy">Greedy <span>11</span></button><button class="chip" data-g="Intervals">Intervals <span>7</span></button><button class="chip" data-g="Binary Search">Binary Search <span>25</span></button><button class="chip" data-g="DP">DP <span>24</span></button><button class="chip" data-g="Priority Queue">Priority Queue <span>15</span></button><button class="chip" data-g="Trees">Trees <span>56</span></button><button class="chip" data-g="Graphs">Graphs <span>4</span></button><button class="chip" data-g="Union Find">Union Find <span>3</span></button><button class="chip" data-g="Tries">Tries <span>5</span></button><button class="chip" data-g="Monotonic Queue-Stack">Monotonic Queue-Stack <span>5</span></button><button class="chip" data-g="Stack">Stack <span>18</span></button><button class="chip" data-g="Linked List">Linked List <span>20</span></button><button class="chip" data-g="Design">Design <span>12</span></button><button class="chip" data-g="Arrays, Strings &amp; Math">Arrays, Strings &amp; Math <span>53</span></button><button class="chip" data-g="Database / SQL">Database / SQL <span>5</span></button><button class="chip" data-g="JavaScript">JavaScript <span>2</span></button></div><!--px--><div class="chips" style="margin-top:12px"><span class="chl">Patterns</span><button class="chip" id="pall" title="Off: cards with ANY selected pattern. On: cards with ALL selected patterns.">Match all</button><span class="sep"></span><span class="chl">Difficulty</span><button class="chip dchip" data-df="E">Easy</button><button class="chip dchip" data-df="M">Medium</button><button class="chip dchip" data-df="H">Hard</button><span class="chl" style="text-transform:none;letter-spacing:0">· tags from LeetCode topics + sub-patterns; click a tag on any card to filter</span></div><div id="pchips"><div class="pg"><span class="pgl">Core</span><button class="chip pchip" data-tg="0">Arrays &amp; Strings (basics) <span>15</span></button><button class="chip pchip" data-tg="1">Arrays &amp; Hashing <span>82</span></button><button class="chip pchip" data-tg="2">Two Pointers <span>81</span></button><button class="chip pchip" data-tg="3">Fast &amp; Slow Pointers <span>9</span></button><button class="chip pchip" data-tg="4">Sliding Window <span>21</span></button><button class="chip pchip" data-tg="5">Prefix Sum <span>19</span></button><button class="chip pchip" data-tg="6">Stack <span>38</span></button><button class="chip pchip" data-tg="7">Monotonic Stack / Queue <span>7</span></button><button class="chip pchip" data-tg="8">Linked List <span>41</span></button><button class="chip pchip" data-tg="9">Binary Search <span>41</span></button><button class="chip pchip" data-tg="10">Binary Search on Answer <span>4</span></button><button class="chip pchip" data-tg="11">Intervals <span>7</span></button><button class="chip pchip" data-tg="12">Line Sweep / Difference Array <span>2</span></button><button class="chip pchip" data-tg="13">Greedy <span>24</span></button><button class="chip pchip" data-tg="14">Sorting <span>48</span></button><button class="chip pchip" data-tg="15">Cyclic Sort <span>4</span></button><button class="chip pchip" data-tg="16">Backtracking <span>20</span></button><button class="chip pchip" data-tg="17">Bit Manipulation <span>24</span></button><button class="chip pchip" data-tg="18">Math &amp; Geometry <span>45</span></button><button class="chip pchip" data-tg="19">Simulation &amp; Matrix <span>26</span></button><button class="chip pchip" data-tg="20">String Matching <span>6</span></button></div><div class="pg"><span class="pgl">Trees &amp; Graphs</span><button class="chip pchip" data-tg="21">Trees <span>58</span></button><button class="chip pchip" data-tg="22">BST <span>15</span></button><button class="chip pchip" data-tg="23">Tries <span>7</span></button><button class="chip pchip" data-tg="24">DFS <span>61</span></button><button class="chip pchip" data-tg="25">BFS <span>43</span></button><button class="chip pchip" data-tg="26">Grid / Matrix Traversal <span>9</span></button><button class="chip pchip" data-tg="27">Graphs <span>13</span></button><button class="chip pchip" data-tg="28">Topological Sort <span>4</span></button><button class="chip pchip" data-tg="29">Union Find <span>6</span></button></div><div class="pg"><span class="pgl">Heaps</span><button class="chip pchip" data-tg="32">Heap / Priority Queue <span>21</span></button><button class="chip pchip" data-tg="33">Heap · Top-K <span>7</span></button><button class="chip pchip" data-tg="34">Heap · Two Heaps <span>2</span></button><button class="chip pchip" data-tg="35">Heap · K-way Merge <span>3</span></button></div><div class="pg"><span class="pgl">DP</span><button class="chip pchip" data-tg="36">DP <span>40</span></button><button class="chip pchip" data-tg="37">DP · 1D / Sequence <span>20</span></button><button class="chip pchip" data-tg="38">DP · Knapsack <span>5</span></button><button class="chip pchip" data-tg="39">DP · Strings <span>9</span></button><button class="chip pchip" data-tg="40">DP · Grid <span>1</span></button><button class="chip pchip" data-tg="42">DP · Stock / State Machine <span>1</span></button><button class="chip pchip" data-tg="43">DP · Bitmask <span>1</span></button><button class="chip pchip" data-tg="44">DP · Trees <span>3</span></button></div><div class="pg"><span class="pgl">Advanced</span><button class="chip pchip" data-tg="45">TreeMap / Ordered Set <span>2</span></button><button class="chip pchip" data-tg="46">Segment / Fenwick Tree <span>1</span></button><button class="chip pchip" data-tg="47">Quickselect &amp; Bucket Sort <span>8</span></button><button class="chip pchip" data-tg="48">Divide &amp; Conquer <span>16</span></button><button class="chip pchip" data-tg="49">Randomized <span>1</span></button><button class="chip pchip" data-tg="50">Iterator <span>1</span></button><button class="chip pchip" data-tg="51">Design <span>26</span></button><button class="chip pchip" data-tg="53">SQL <span>5</span></button></div></div><!--/px--></div></header>
+<div class="wrap nonav"><nav><ul><li class="todo-li"><a href="#roi" class="tgh todo-link">Study priorities</a></li><li class="todo-li"><a href="#todo" class="tgh todo-link">Still to solve <span>30</span></a></li><li class="tg" data-g="Notes"><a href="#g-notes" class="tgh">Notes <span>1</span></a><ul><li data-id="p0"><a href="#p0">Rabin-Karp: rolling hash (your note)</a></li></ul></li><li class="tg" data-g="Sliding Window"><a href="#g-sliding-window" class="tgh">Sliding Window <span>18</span></a><ul><li data-id="p1"><a href="#p1">Check If a String Contains All Binary Codes of Size K</a></li><li data-id="p2"><a href="#p2">Find All Anagrams in a String</a></li><li data-id="p3"><a href="#p3">Fruit Into Baskets</a></li><li data-id="p4"><a href="#p4">K Radius Subarray Averages</a></li><li data-id="p5"><a href="#p5">Longest Repeating Character Replacement</a></li><li data-id="p6"><a href="#p6">Longest Subarray of 1&#x27;s After Deleting One Element</a></li><li data-id="p7"><a href="#p7">Longest Substring Without Repeating Characters</a></li><li data-id="p8"><a href="#p8">Max Consecutive Ones II</a></li><li data-id="p9"><a href="#p9">Max Consecutive Ones III</a></li><li data-id="p10"><a href="#p10">Maximum Average Subarray I</a></li><li data-id="p11"><a href="#p11">Maximum Number of Vowels in a Substring of Given Length</a></li><li data-id="p12"><a href="#p12">Maximum Sum of Distinct Subarrays With Length K</a></li><li data-id="p13"><a href="#p13">Minimum Size Subarray Sum</a></li><li data-id="p14"><a href="#p14">Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold</a></li><li data-id="p15"><a href="#p15">Permutation in String</a></li><li data-id="p16"><a href="#p16">Repeated DNA Sequences</a></li><li data-id="p17"><a href="#p17">Subarray Product Less Than K</a></li><li data-id="p18"><a href="#p18">Substrings of Size Three with Distinct Characters</a></li></ul></li><li class="tg" data-g="Two Pointers"><a href="#g-two-pointers" class="tgh">Two Pointers <span>45</span></a><ul><li data-id="p19"><a href="#p19">3Sum</a></li><li data-id="p20"><a href="#p20">3Sum Closest</a></li><li data-id="p21"><a href="#p21">4Sum</a></li><li data-id="p22"><a href="#p22">Apply Operations to an Array</a></li><li data-id="p23"><a href="#p23">Backspace String Compare</a></li><li data-id="p24"><a href="#p24">Container With Most Water</a></li><li data-id="p25"><a href="#p25">Duplicate Zeros</a></li><li data-id="p26"><a href="#p26">Find All K-Distant Indices in an Array</a></li><li data-id="p27"><a href="#p27">Flipping an Image</a></li><li data-id="p28"><a href="#p28">Intersection of Three Sorted Arrays</a></li><li data-id="p29"><a href="#p29">Intersection of Two Linked Lists</a></li><li data-id="p30"><a href="#p30">Is Subsequence</a></li><li data-id="p31"><a href="#p31">Lexicographically Smallest Palindrome</a></li><li data-id="p32"><a href="#p32">Make String a Subsequence Using Cyclic Increments</a></li><li data-id="p33"><a href="#p33">Max Number of K-Sum Pairs</a></li><li data-id="p34"><a href="#p34">Merge Sorted Array</a></li><li data-id="p35"><a href="#p35">Merge Strings Alternately</a></li><li data-id="p36"><a href="#p36">Merge Two 2D Arrays by Summing Values</a></li><li data-id="p37"><a href="#p37">Minimum Length of String After Deleting Similar Ends</a></li><li data-id="p38"><a href="#p38">Move Zeroes</a></li><li data-id="p39"><a href="#p39">Partition Array According to Given Pivot</a></li><li data-id="p40"><a href="#p40">Rearrange Array Elements by Sign</a></li><li data-id="p41"><a href="#p41">Remove Duplicates from Sorted Array</a></li><li data-id="p42"><a href="#p42">Remove Element</a></li><li data-id="p43"><a href="#p43">Reverse Prefix of Word</a></li><li data-id="p44"><a href="#p44">Reverse String</a></li><li data-id="p45"><a href="#p45">Reverse Vowels of a String</a></li><li data-id="p46"><a href="#p46">Reverse Words in a String III</a></li><li data-id="p47"><a href="#p47">Rotate Array</a></li><li data-id="p48"><a href="#p48">Search a 2D Matrix II</a></li><li data-id="p49"><a href="#p49">Sentence Similarity III</a></li><li data-id="p50"><a href="#p50">Shortest Distance to a Character</a></li><li data-id="p51"><a href="#p51">Sort Array By Parity</a></li><li data-id="p52"><a href="#p52">Sort Array By Parity II</a></li><li data-id="p53"><a href="#p53">Sort Colors</a></li><li data-id="p54"><a href="#p54">Squares of a Sorted Array</a></li><li data-id="p55"><a href="#p55">String Compression</a></li><li data-id="p56"><a href="#p56">Swapping Nodes in a Linked List</a></li><li data-id="p57"><a href="#p57">Trapping Rain Water</a></li><li data-id="p58"><a href="#p58">Two Sum II - Input Array Is Sorted</a></li><li data-id="p59"><a href="#p59">Valid Mountain Array</a></li><li data-id="p60"><a href="#p60">Valid Palindrome</a></li><li data-id="p61"><a href="#p61">Valid Palindrome II</a></li><li data-id="p62"><a href="#p62">Valid Word Abbreviation</a></li><li data-id="p63"><a href="#p63">Watering Plants II</a></li></ul></li><li class="tg" data-g="Fast and Slow Pointers"><a href="#g-fast-and-slow-pointers" class="tgh">Fast and Slow Pointers <span>9</span></a><ul><li data-id="p64"><a href="#p64">Delete the Middle Node of a Linked List</a></li><li data-id="p65"><a href="#p65">Find the Duplicate Number</a></li><li data-id="p66"><a href="#p66">Happy Number</a></li><li data-id="p67"><a href="#p67">Linked List Cycle</a></li><li data-id="p68"><a href="#p68">Linked List Cycle II</a></li><li data-id="p69"><a href="#p69">Middle of the Linked List</a></li><li data-id="p70"><a href="#p70">Palindrome Linked List</a></li><li data-id="p71"><a href="#p71">Remove Nth Node From End of List</a></li><li data-id="p72"><a href="#p72">Reorder List</a></li></ul></li><li class="tg" data-g="Prefix Sum"><a href="#g-prefix-sum" class="tgh">Prefix Sum <span>14</span></a><ul><li data-id="p73"><a href="#p73">Count Vowel Strings in Ranges</a></li><li data-id="p74"><a href="#p74">Find Pivot Index</a></li><li data-id="p75"><a href="#p75">Find the Highest Altitude</a></li><li data-id="p76"><a href="#p76">Left and Right Sum Differences</a></li><li data-id="p77"><a href="#p77">Maximum Population Year</a></li><li data-id="p78"><a href="#p78">Maximum Size Subarray Sum Equals k</a></li><li data-id="p79"><a href="#p79">Path Sum III</a></li><li data-id="p80"><a href="#p80">Product of Array Except Self</a></li><li data-id="p81"><a href="#p81">Random Pick with Weight</a></li><li data-id="p82"><a href="#p82">Range Sum Query - Immutable</a></li><li data-id="p83"><a href="#p83">Running Sum of 1d Array</a></li><li data-id="p84"><a href="#p84">Subarray Sum Equals K</a></li><li data-id="p85"><a href="#p85">Sum of Absolute Differences in a Sorted Array</a></li><li data-id="p86"><a href="#p86">Sum of All Odd Length Subarrays</a></li></ul></li><li class="tg" data-g="Hashing"><a href="#g-hashing" class="tgh">Hashing <span>27</span></a><ul><li data-id="p87"><a href="#p87">Check If N and Its Double Exist</a></li><li data-id="p88"><a href="#p88">Contains Duplicate</a></li><li data-id="p89"><a href="#p89">Dot Product of Two Sparse Vectors</a></li><li data-id="p90"><a href="#p90">Find All Duplicates in an Array</a></li><li data-id="p91"><a href="#p91">Find All Numbers Disappeared in an Array</a></li><li data-id="p92"><a href="#p92">Find the Difference of Two Arrays</a></li><li data-id="p93"><a href="#p93">Find Words That Can Be Formed by Characters</a></li><li data-id="p94"><a href="#p94">First Unique Character in a String</a></li><li data-id="p95"><a href="#p95">Group Anagrams</a></li><li data-id="p96"><a href="#p96">How Many Numbers Are Smaller Than the Current Number</a></li><li data-id="p97"><a href="#p97">Intersection of Two Arrays</a></li><li data-id="p98"><a href="#p98">Intersection of Two Arrays II</a></li><li data-id="p99"><a href="#p99">Isomorphic Strings</a></li><li data-id="p100"><a href="#p100">Longest Consecutive Sequence</a></li><li data-id="p101"><a href="#p101">Longest Palindrome</a></li><li data-id="p102"><a href="#p102">Number of Good Pairs</a></li><li data-id="p103"><a href="#p103">Rank Transform of an Array</a></li><li data-id="p104"><a href="#p104">Ransom Note</a></li><li data-id="p105"><a href="#p105">Relative Sort Array</a></li><li data-id="p106"><a href="#p106">Rings and Rods</a></li><li data-id="p107"><a href="#p107">Roman to Integer</a></li><li data-id="p108"><a href="#p108">Two Sum</a></li><li data-id="p109"><a href="#p109">Unique Number of Occurrences</a></li><li data-id="p110"><a href="#p110">Valid Anagram</a></li><li data-id="p111"><a href="#p111">Valid Sudoku</a></li><li data-id="p112"><a href="#p112">Word Pattern</a></li><li data-id="p113"><a href="#p113">X of a Kind in a Deck of Cards</a></li></ul></li><li class="tg" data-g="Recursion Backtracking"><a href="#g-recursion-backtracking" class="tgh">Recursion Backtracking <span>16</span></a><ul><li data-id="p114"><a href="#p114">Combination Sum</a></li><li data-id="p115"><a href="#p115">Combination Sum II</a></li><li data-id="p116"><a href="#p116">Combination Sum III</a></li><li data-id="p117"><a href="#p117">Combinations</a></li><li data-id="p118"><a href="#p118">Generalized Abbreviation</a></li><li data-id="p119"><a href="#p119">Generate Parentheses</a></li><li data-id="p120"><a href="#p120">Letter Case Permutation</a></li><li data-id="p121"><a href="#p121">Letter Combinations of a Phone Number</a></li><li data-id="p122"><a href="#p122">Palindrome Partitioning</a></li><li data-id="p123"><a href="#p123">Partition to K Equal Sum Subsets</a></li><li data-id="p124"><a href="#p124">Permutations</a></li><li data-id="p125"><a href="#p125">Permutations II</a></li><li data-id="p126"><a href="#p126">Subsets</a></li><li data-id="p127"><a href="#p127">Subsets II</a></li><li data-id="p128"><a href="#p128">Sudoku Solver</a></li><li data-id="p129"><a href="#p129">Word Search</a></li></ul></li><li class="tg" data-g="DFS"><a href="#g-dfs" class="tgh">DFS <span>5</span></a><ul><li data-id="p130"><a href="#p130">Flood Fill</a></li><li data-id="p131"><a href="#p131">Keys and Rooms</a></li><li data-id="p132"><a href="#p132">Max Area of Island</a></li><li data-id="p133"><a href="#p133">Number of Islands</a></li><li data-id="p134"><a href="#p134">Pacific Atlantic Water Flow</a></li></ul></li><li class="tg" data-g="BFS"><a href="#g-bfs" class="tgh">BFS <span>3</span></a><ul><li data-id="p135"><a href="#p135">01 Matrix</a></li><li data-id="p136"><a href="#p136">Rotting Oranges</a></li><li data-id="p137"><a href="#p137">Shortest Path in Binary Matrix</a></li></ul></li><li class="tg" data-g="Topological Sort"><a href="#g-topological-sort" class="tgh">Topological Sort <span>4</span></a><ul><li data-id="p138"><a href="#p138">Alien Dictionary</a></li><li data-id="p139"><a href="#p139">Course Schedule</a></li><li data-id="p140"><a href="#p140">Course Schedule II</a></li><li data-id="p141"><a href="#p141">Minimum Height Trees</a></li></ul></li><li class="tg" data-g="Bit Manipulation"><a href="#g-bit-manipulation" class="tgh">Bit Manipulation <span>13</span></a><ul><li data-id="p142"><a href="#p142">Convert a Number to Hexadecimal</a></li><li data-id="p143"><a href="#p143">Counting Bits</a></li><li data-id="p144"><a href="#p144">Divide Two Integers</a></li><li data-id="p145"><a href="#p145">Find the Difference</a></li><li data-id="p146"><a href="#p146">Maximum Product of Word Lengths</a></li><li data-id="p147"><a href="#p147">Missing Number</a></li><li data-id="p148"><a href="#p148">Number of 1 Bits</a></li><li data-id="p149"><a href="#p149">Number of Steps to Reduce a Number to Zero</a></li><li data-id="p150"><a href="#p150">Power of Two</a></li><li data-id="p151"><a href="#p151">Reverse Bits</a></li><li data-id="p152"><a href="#p152">Single Number</a></li><li data-id="p153"><a href="#p153">Single Number III</a></li><li data-id="p154"><a href="#p154">Sum of Two Integers</a></li></ul></li><li class="tg" data-g="Greedy"><a href="#g-greedy" class="tgh">Greedy <span>11</span></a><ul><li data-id="p155"><a href="#p155">Best Time to Buy and Sell Stock</a></li><li data-id="p156"><a href="#p156">Can Place Flowers</a></li><li data-id="p157"><a href="#p157">DI String Match</a></li><li data-id="p158"><a href="#p158">Increasing Triplet Subsequence</a></li><li data-id="p159"><a href="#p159">Integer to Roman</a></li><li data-id="p160"><a href="#p160">Jump Game</a></li><li data-id="p161"><a href="#p161">Largest Merge Of Two Strings</a></li><li data-id="p162"><a href="#p162">Minimum Number of Operations to Convert Time</a></li><li data-id="p163"><a href="#p163">Partition Labels</a></li><li data-id="p164"><a href="#p164">Separate Black and White Balls</a></li><li data-id="p165"><a href="#p165">Task Scheduler</a></li></ul></li><li class="tg" data-g="Intervals"><a href="#g-intervals" class="tgh">Intervals <span>7</span></a><ul><li data-id="p166"><a href="#p166">Insert Interval</a></li><li data-id="p167"><a href="#p167">Interval List Intersections</a></li><li data-id="p168"><a href="#p168">Meeting Rooms</a></li><li data-id="p169"><a href="#p169">Meeting Rooms II</a></li><li data-id="p170"><a href="#p170">Merge Intervals</a></li><li data-id="p171"><a href="#p171">Minimum Number of Arrows to Burst Balloons</a></li><li data-id="p172"><a href="#p172">Non-overlapping Intervals</a></li></ul></li><li class="tg" data-g="Binary Search"><a href="#g-binary-search" class="tgh">Binary Search <span>25</span></a><ul><li data-id="p173"><a href="#p173">Binary Search</a></li><li data-id="p174"><a href="#p174">Capacity To Ship Packages Within D Days</a></li><li data-id="p175"><a href="#p175">Count Negative Numbers in a Sorted Matrix</a></li><li data-id="p176"><a href="#p176">Find First and Last Position of Element in Sorted Array</a></li><li data-id="p177"><a href="#p177">Find K Closest Elements</a></li><li data-id="p178"><a href="#p178">Find Minimum in Rotated Sorted Array</a></li><li data-id="p179"><a href="#p179">Find Peak Element</a></li><li data-id="p180"><a href="#p180">Find Smallest Common Element in All Rows</a></li><li data-id="p181"><a href="#p181">Find Smallest Letter Greater Than Target</a></li><li data-id="p182"><a href="#p182">First Bad Version</a></li><li data-id="p183"><a href="#p183">Koko Eating Bananas</a></li><li data-id="p184"><a href="#p184">Kth Missing Positive Number</a></li><li data-id="p185"><a href="#p185">Kth Smallest Element in a Sorted Matrix</a></li><li data-id="p186"><a href="#p186">Median of Two Sorted Arrays</a></li><li data-id="p187"><a href="#p187">Peak Index in a Mountain Array</a></li><li data-id="p188"><a href="#p188">Search a 2D Matrix</a></li><li data-id="p189"><a href="#p189">Search in a Sorted Array of Unknown Size</a></li><li data-id="p190"><a href="#p190">Search in Rotated Sorted Array</a></li><li data-id="p191"><a href="#p191">Search in Rotated Sorted Array II</a></li><li data-id="p192"><a href="#p192">Search Insert Position</a></li><li data-id="p193"><a href="#p193">Single Element in a Sorted Array</a></li><li data-id="p194"><a href="#p194">Split Array Largest Sum</a></li><li data-id="p195"><a href="#p195">Sqrt(x)</a></li><li data-id="p196"><a href="#p196">Time Based Key-Value Store</a></li><li data-id="p197"><a href="#p197">Valid Perfect Square</a></li></ul></li><li class="tg" data-g="DP"><a href="#g-dp" class="tgh">DP <span>24</span></a><ul><li data-id="p198"><a href="#p198">Climbing Stairs</a></li><li data-id="p199"><a href="#p199">Coin Change</a></li><li data-id="p200"><a href="#p200">Combination Sum IV</a></li><li data-id="p201"><a href="#p201">Decode Ways</a></li><li data-id="p202"><a href="#p202">Edit Distance</a></li><li data-id="p203"><a href="#p203">Fibonacci Number</a></li><li data-id="p204"><a href="#p204">House Robber</a></li><li data-id="p205"><a href="#p205">House Robber II</a></li><li data-id="p206"><a href="#p206">Longest Common Subsequence</a></li><li data-id="p207"><a href="#p207">Longest Increasing Subsequence</a></li><li data-id="p208"><a href="#p208">Longest Palindromic Substring</a></li><li data-id="p209"><a href="#p209">Maximum Product Subarray</a></li><li data-id="p210"><a href="#p210">Maximum Subarray</a></li><li data-id="p211"><a href="#p211">Min Cost Climbing Stairs</a></li><li data-id="p212"><a href="#p212">Number of Longest Increasing Subsequence</a></li><li data-id="p213"><a href="#p213">Palindromic Substrings</a></li><li data-id="p214"><a href="#p214">Partition Equal Subset Sum</a></li><li data-id="p215"><a href="#p215">Pascal&#x27;s Triangle</a></li><li data-id="p216"><a href="#p216">Pascal&#x27;s Triangle II</a></li><li data-id="p217"><a href="#p217">Shortest Common Supersequence</a></li><li data-id="p218"><a href="#p218">Target Sum</a></li><li data-id="p219"><a href="#p219">Triangle</a></li><li data-id="p220"><a href="#p220">Unique Paths</a></li><li data-id="p221"><a href="#p221">Word Break</a></li></ul></li><li class="tg" data-g="Priority Queue"><a href="#g-priority-queue" class="tgh">Priority Queue <span>15</span></a><ul><li data-id="p222"><a href="#p222">Find K Pairs with Smallest Sums</a></li><li data-id="p223"><a href="#p223">Find Median from Data Stream</a></li><li data-id="p224"><a href="#p224">Find Subsequence of Length K With the Largest Sum</a></li><li data-id="p225"><a href="#p225">Furthest Building You Can Reach</a></li><li data-id="p226"><a href="#p226">K Closest Points to Origin</a></li><li data-id="p227"><a href="#p227">Kth Largest Element in a Stream</a></li><li data-id="p228"><a href="#p228">Kth Largest Element in an Array</a></li><li data-id="p229"><a href="#p229">Last Stone Weight</a></li><li data-id="p230"><a href="#p230">Merge k Sorted Lists</a></li><li data-id="p231"><a href="#p231">Minimum Cost to Connect Sticks</a></li><li data-id="p232"><a href="#p232">Reorganize String</a></li><li data-id="p233"><a href="#p233">Sliding Window Median</a></li><li data-id="p234"><a href="#p234">Sort Characters By Frequency</a></li><li data-id="p235"><a href="#p235">The K Weakest Rows in a Matrix</a></li><li data-id="p236"><a href="#p236">Top K Frequent Elements</a></li></ul></li><li class="tg" data-g="Trees"><a href="#g-trees" class="tgh">Trees <span>56</span></a><ul><li data-id="p237"><a href="#p237">All Nodes Distance K in Binary Tree</a></li><li data-id="p238"><a href="#p238">Average of Levels in Binary Tree</a></li><li data-id="p239"><a href="#p239">Balanced Binary Tree</a></li><li data-id="p240"><a href="#p240">Binary Search Tree Iterator</a></li><li data-id="p241"><a href="#p241">Binary Tree Level Order Traversal</a></li><li data-id="p242"><a href="#p242">Binary Tree Level Order Traversal II</a></li><li data-id="p243"><a href="#p243">Binary Tree Maximum Path Sum</a></li><li data-id="p244"><a href="#p244">Binary Tree Paths</a></li><li data-id="p245"><a href="#p245">Binary Tree Postorder Traversal</a></li><li data-id="p246"><a href="#p246">Binary Tree Preorder Traversal</a></li><li data-id="p247"><a href="#p247">Binary Tree Right Side View</a></li><li data-id="p248"><a href="#p248">Binary Tree Zigzag Level Order Traversal</a></li><li data-id="p249"><a href="#p249">Boundary of Binary Tree</a></li><li data-id="p250"><a href="#p250">Closest Binary Search Tree Value</a></li><li data-id="p251"><a href="#p251">Construct Binary Tree from Inorder and Postorder Traversal</a></li><li data-id="p252"><a href="#p252">Construct Binary Tree from Preorder and Inorder Traversal</a></li><li data-id="p253"><a href="#p253">Convert Sorted Array to Binary Search Tree</a></li><li data-id="p254"><a href="#p254">Delete Node in a BST</a></li><li data-id="p255"><a href="#p255">Diameter of Binary Tree</a></li><li data-id="p256"><a href="#p256">Evaluate Boolean Binary Tree</a></li><li data-id="p257"><a href="#p257">Find Leaves of Binary Tree</a></li><li data-id="p258"><a href="#p258">Find Mode in Binary Search Tree</a></li><li data-id="p259"><a href="#p259">Insert into a Binary Search Tree</a></li><li data-id="p260"><a href="#p260">Invert Binary Tree</a></li><li data-id="p261"><a href="#p261">Kth Smallest Element in a BST</a></li><li data-id="p262"><a href="#p262">Lowest Common Ancestor of a Binary Tree</a></li><li data-id="p263"><a href="#p263">Lowest Common Ancestor of a Binary Tree II</a></li><li data-id="p264"><a href="#p264">Maximum Binary Tree</a></li><li data-id="p265"><a href="#p265">Maximum Depth of Binary Tree</a></li><li data-id="p266"><a href="#p266">Maximum Depth of N-ary Tree</a></li><li data-id="p267"><a href="#p267">Maximum Width of Binary Tree</a></li><li data-id="p268"><a href="#p268">Merge Two Binary Trees</a></li><li data-id="p269"><a href="#p269">Minimum Absolute Difference in BST</a></li><li data-id="p270"><a href="#p270">Minimum Depth of Binary Tree</a></li><li data-id="p271"><a href="#p271">Minimum Distance Between BST Nodes</a></li><li data-id="p272"><a href="#p272">N-ary Tree Level Order Traversal</a></li><li data-id="p273"><a href="#p273">N-ary Tree Postorder Traversal</a></li><li data-id="p274"><a href="#p274">N-ary Tree Preorder Traversal</a></li><li data-id="p275"><a href="#p275">Path Sum</a></li><li data-id="p276"><a href="#p276">Path Sum II</a></li><li data-id="p277"><a href="#p277">Path Sum IV</a></li><li data-id="p278"><a href="#p278">Populating Next Right Pointers in Each Node</a></li><li data-id="p279"><a href="#p279">Populating Next Right Pointers in Each Node II</a></li><li data-id="p280"><a href="#p280">Same Tree</a></li><li data-id="p281"><a href="#p281">Search in a Binary Search Tree</a></li><li data-id="p282"><a href="#p282">Serialize and Deserialize Binary Tree</a></li><li data-id="p283"><a href="#p283">Serialize and Deserialize BST</a></li><li data-id="p284"><a href="#p284">Split BST</a></li><li data-id="p285"><a href="#p285">Subtree of Another Tree</a></li><li data-id="p286"><a href="#p286">Sum of Root To Leaf Binary Numbers</a></li><li data-id="p287"><a href="#p287">Sum Root to Leaf Numbers</a></li><li data-id="p288"><a href="#p288">Symmetric Tree</a></li><li data-id="p289"><a href="#p289">Two Sum IV - Input is a BST</a></li><li data-id="p290"><a href="#p290">Univalued Binary Tree</a></li><li data-id="p291"><a href="#p291">Validate Binary Search Tree</a></li><li data-id="p292"><a href="#p292">Vertical Order Traversal of a Binary Tree</a></li></ul></li><li class="tg" data-g="Graphs"><a href="#g-graphs" class="tgh">Graphs <span>4</span></a><ul><li data-id="p293"><a href="#p293">Clone Graph</a></li><li data-id="p294"><a href="#p294">Find the Celebrity</a></li><li data-id="p295"><a href="#p295">Find the Town Judge</a></li><li data-id="p296"><a href="#p296">Minimum Number of Vertices to Reach All Nodes</a></li></ul></li><li class="tg" data-g="Union Find"><a href="#g-union-find" class="tgh">Union Find <span>3</span></a><ul><li data-id="p297"><a href="#p297">Find if Path Exists in Graph</a></li><li data-id="p298"><a href="#p298">Graph Valid Tree</a></li><li data-id="p299"><a href="#p299">Number of Connected Components in an Undirected Graph</a></li></ul></li><li class="tg" data-g="Tries"><a href="#g-tries" class="tgh">Tries <span>5</span></a><ul><li data-id="p300"><a href="#p300">Design Add and Search Words Data Structure</a></li><li data-id="p301"><a href="#p301">Implement Trie (Prefix Tree)</a></li><li data-id="p302"><a href="#p302">Index Pairs of a String</a></li><li data-id="p303"><a href="#p303">Maximum XOR of Two Numbers in an Array</a></li><li data-id="p304"><a href="#p304">Word Search II</a></li></ul></li><li class="tg" data-g="Monotonic Queue-Stack"><a href="#g-monotonic-queue-stack" class="tgh">Monotonic Queue-Stack <span>5</span></a><ul><li data-id="p305"><a href="#p305">Largest Rectangle in Histogram</a></li><li data-id="p306"><a href="#p306">Next Greater Element I</a></li><li data-id="p307"><a href="#p307">Next Greater Element II</a></li><li data-id="p308"><a href="#p308">Next Greater Node In Linked List</a></li><li data-id="p309"><a href="#p309">Sliding Window Maximum</a></li></ul></li><li class="tg" data-g="Stack"><a href="#g-stack" class="tgh">Stack <span>18</span></a><ul><li data-id="p310"><a href="#p310">Asteroid Collision</a></li><li data-id="p311"><a href="#p311">Baseball Game</a></li><li data-id="p312"><a href="#p312">Basic Calculator II</a></li><li data-id="p314"><a href="#p314">Basic Calculator III</a></li><li data-id="p315"><a href="#p315">Decode String</a></li><li data-id="p316"><a href="#p316">Evaluate Reverse Polish Notation</a></li><li data-id="p317"><a href="#p317">Implement Queue using Stacks</a></li><li data-id="p318"><a href="#p318">Implement Stack using Queues</a></li><li data-id="p319"><a href="#p319">Min Stack</a></li><li data-id="p320"><a href="#p320">Minimum Add to Make Parentheses Valid</a></li><li data-id="p321"><a href="#p321">Minimum Insertions to Balance a Parentheses String</a></li><li data-id="p322"><a href="#p322">Minimum Remove to Make Valid Parentheses</a></li><li data-id="p323"><a href="#p323">Remove All Adjacent Duplicates In String</a></li><li data-id="p324"><a href="#p324">Remove All Adjacent Duplicates in String II</a></li><li data-id="p325"><a href="#p325">Remove Outermost Parentheses</a></li><li data-id="p326"><a href="#p326">Reverse Substrings Between Each Pair of Parentheses</a></li><li data-id="p327"><a href="#p327">Simplify Path</a></li><li data-id="p328"><a href="#p328">Valid Parentheses</a></li></ul></li><li class="tg" data-g="Linked List"><a href="#g-linked-list" class="tgh">Linked List <span>20</span></a><ul><li data-id="p329"><a href="#p329">Add Two Numbers</a></li><li data-id="p330"><a href="#p330">Add Two Numbers II</a></li><li data-id="p331"><a href="#p331">Add Two Polynomials Represented as Linked Lists</a></li><li data-id="p332"><a href="#p332">Copy List with Random Pointer</a></li><li data-id="p333"><a href="#p333">Delete Node in a Linked List</a></li><li data-id="p334"><a href="#p334">Flatten a Multilevel Doubly Linked List</a></li><li data-id="p335"><a href="#p335">Insert into a Sorted Circular Linked List</a></li><li data-id="p336"><a href="#p336">Insertion Sort List</a></li><li data-id="p337"><a href="#p337">Merge Two Sorted Lists</a></li><li data-id="p338"><a href="#p338">Odd Even Linked List</a></li><li data-id="p339"><a href="#p339">Print Immutable Linked List in Reverse</a></li><li data-id="p340"><a href="#p340">Remove Duplicates from Sorted List</a></li><li data-id="p341"><a href="#p341">Remove Duplicates from Sorted List II</a></li><li data-id="p342"><a href="#p342">Remove Linked List Elements</a></li><li data-id="p343"><a href="#p343">Reverse Linked List</a></li><li data-id="p344"><a href="#p344">Reverse Linked List II</a></li><li data-id="p345"><a href="#p345">Reverse Nodes in k-Group</a></li><li data-id="p346"><a href="#p346">Rotate List</a></li><li data-id="p347"><a href="#p347">Sort List</a></li><li data-id="p348"><a href="#p348">Swap Nodes in Pairs</a></li></ul></li><li class="tg" data-g="Design"><a href="#g-design" class="tgh">Design <span>12</span></a><ul><li data-id="p349"><a href="#p349">Design Browser History</a></li><li data-id="p350"><a href="#p350">Design HashMap</a></li><li data-id="p351"><a href="#p351">Design HashSet</a></li><li data-id="p352"><a href="#p352">Design Linked List</a></li><li data-id="p353"><a href="#p353">Design Skiplist</a></li><li data-id="p354"><a href="#p354">LFU Cache</a></li><li data-id="p355"><a href="#p355">Logger Rate Limiter</a></li><li data-id="p356"><a href="#p356">LRU Cache</a></li><li data-id="p357"><a href="#p357">Max Stack</a></li><li data-id="p358"><a href="#p358">Maximum Frequency Stack</a></li><li data-id="p359"><a href="#p359">Moving Average from Data Stream</a></li><li data-id="p360"><a href="#p360">Two Sum III - Data structure design</a></li></ul></li><li class="tg" data-g="Arrays, Strings &amp; Math"><a href="#g-arrays-strings-math" class="tgh">Arrays, Strings &amp; Math <span>53</span></a><ul><li data-id="p361"><a href="#p361">Add Binary</a></li><li data-id="p362"><a href="#p362">Add Strings</a></li><li data-id="p363"><a href="#p363">Add Two Integers</a></li><li data-id="p364"><a href="#p364">Build Array from Permutation</a></li><li data-id="p365"><a href="#p365">Concatenation of Array</a></li><li data-id="p366"><a href="#p366">Convert 1D Array Into 2D Array</a></li><li data-id="p367"><a href="#p367">Count Binary Substrings</a></li><li data-id="p368"><a href="#p368">Counting Words With a Given Prefix</a></li><li data-id="p369"><a href="#p369">Decompress Run-Length Encoded List</a></li><li data-id="p370"><a href="#p370">Defanging an IP Address</a></li><li data-id="p371"><a href="#p371">Encode and Decode Strings</a></li><li data-id="p372"><a href="#p372">Excel Sheet Column Number</a></li><li data-id="p373"><a href="#p373">Excel Sheet Column Title</a></li><li data-id="p374"><a href="#p374">Find Numbers with Even Number of Digits</a></li><li data-id="p375"><a href="#p375">Find Target Indices After Sorting Array</a></li><li data-id="p376"><a href="#p376">Find the Index of the First Occurrence in a String</a></li><li data-id="p377"><a href="#p377">Find the Winner of the Circular Game</a></li><li data-id="p378"><a href="#p378">Find Winner on a Tic Tac Toe Game</a></li><li data-id="p379"><a href="#p379">Fizz Buzz</a></li><li data-id="p380"><a href="#p380">Greatest Common Divisor of Strings</a></li><li data-id="p381"><a href="#p381">Height Checker</a></li><li data-id="p382"><a href="#p382">Island Perimeter</a></li><li data-id="p383"><a href="#p383">Kids With the Greatest Number of Candies</a></li><li data-id="p384"><a href="#p384">Longest Common Prefix</a></li><li data-id="p385"><a href="#p385">Majority Element</a></li><li data-id="p386"><a href="#p386">Max Consecutive Ones</a></li><li data-id="p387"><a href="#p387">Missing Ranges</a></li><li data-id="p388"><a href="#p388">Multiply Strings</a></li><li data-id="p389"><a href="#p389">Next Greater Element III</a></li><li data-id="p390"><a href="#p390">Next Permutation</a></li><li data-id="p391"><a href="#p391">Number of Days Between Two Dates</a></li><li data-id="p392"><a href="#p392">Palindrome Number</a></li><li data-id="p393"><a href="#p393">Plus One</a></li><li data-id="p394"><a href="#p394">Pow(x, n)</a></li><li data-id="p395"><a href="#p395">Rearrange Spaces Between Words</a></li><li data-id="p396"><a href="#p396">Repeated Substring Pattern</a></li><li data-id="p397"><a href="#p397">Replace Elements with Greatest Element on Right Side</a></li><li data-id="p398"><a href="#p398">Reshape the Matrix</a></li><li data-id="p399"><a href="#p399">Reverse Integer</a></li><li data-id="p400"><a href="#p400">Rotate Image</a></li><li data-id="p401"><a href="#p401">Set Matrix Zeroes</a></li><li data-id="p402"><a href="#p402">Shuffle String</a></li><li data-id="p403"><a href="#p403">Sign of the Product of an Array</a></li><li data-id="p404"><a href="#p404">Sort an Array</a></li><li data-id="p405"><a href="#p405">Spiral Matrix</a></li><li data-id="p406"><a href="#p406">Spiral Matrix II</a></li><li data-id="p407"><a href="#p407">String Compression III</a></li><li data-id="p408"><a href="#p408">String to Integer (atoi)</a></li><li data-id="p409"><a href="#p409">Student Attendance Record I</a></li><li data-id="p410"><a href="#p410">Summary Ranges</a></li><li data-id="p411"><a href="#p411">Third Maximum Number</a></li><li data-id="p412"><a href="#p412">Toeplitz Matrix</a></li><li data-id="p413"><a href="#p413">Zigzag Conversion</a></li></ul></li><li class="tg" data-g="Database / SQL"><a href="#g-database-sql" class="tgh">Database / SQL <span>5</span></a><ul><li data-id="p414"><a href="#p414">Big Countries</a></li><li data-id="p415"><a href="#p415">Combine Two Tables</a></li><li data-id="p416"><a href="#p416">Customer Placing the Largest Number of Orders</a></li><li data-id="p417"><a href="#p417">Find Total Time Spent by Each Employee</a></li><li data-id="p418"><a href="#p418">Recyclable and Low Fat Products</a></li></ul></li><li class="tg" data-g="JavaScript"><a href="#g-javascript" class="tgh">JavaScript <span>2</span></a><ul><li data-id="p419"><a href="#p419">Flatten Deeply Nested Array</a></li><li data-id="p420"><a href="#p420">Join Two Arrays by ID</a></li></ul></li></ul></nav><main><details id="roi" class="todo-sec fold"><summary><h2>Study priorities <span>interview ROI by pattern vs. problems you have solved</span></h2></summary>
+<div class="roi"><div class="rt"><div class="rtn" style="color:#1f7a5c">Highest ROI</div><a class="rr" href="#g-dfs"><span class="rl">DFS</span><span class="rb"><span style="width:9%;background:#1f7a5c"></span></span><span class="rv">5</span></a><a class="rr" href="#g-bfs"><span class="rl">BFS</span><span class="rb"><span style="width:5%;background:#1f7a5c"></span></span><span class="rv">3</span></a><a class="rr" href="#g-two-pointers"><span class="rl">Two Pointers</span><span class="rb"><span style="width:80%;background:#1f7a5c"></span></span><span class="rv">45</span></a><a class="rr" href="#g-trees"><span class="rl">Trees<sup>*</sup></span><span class="rb"><span style="width:100%;background:#1f7a5c"></span></span><span class="rv">56</span></a><a class="rr" href="#g-fast-and-slow-pointers"><span class="rl">Fast and Slow Pointers<sup>*</sup></span><span class="rb"><span style="width:16%;background:#1f7a5c"></span></span><span class="rv">9</span></a><a class="rr" href="#g-sliding-window"><span class="rl">Sliding Window<sup>*</sup></span><span class="rb"><span style="width:32%;background:#1f7a5c"></span></span><span class="rv">18</span></a></div><div class="rt"><div class="rtn" style="color:#3d8f6f">Very high ROI</div><a class="rr" href="#g-hashing"><span class="rl">Hashing</span><span class="rb"><span style="width:48%;background:#3d8f6f"></span></span><span class="rv">27</span></a><a class="rr" href="#g-linked-list"><span class="rl">Linked List</span><span class="rb"><span style="width:36%;background:#3d8f6f"></span></span><span class="rv">20</span></a><a class="rr" href="#g-stack"><span class="rl">Stack</span><span class="rb"><span style="width:34%;background:#3d8f6f"></span></span><span class="rv">18</span></a><a class="rr" href="#g-arrays-strings-math"><span class="rl">Arrays, Strings &amp; Math</span><span class="rb"><span style="width:95%;background:#3d8f6f"></span></span><span class="rv">53</span></a><a class="rr" href="#g-binary-search"><span class="rl">Binary Search<sup>*</sup></span><span class="rb"><span style="width:45%;background:#3d8f6f"></span></span><span class="rv">25</span></a><a class="rr" href="#g-prefix-sum"><span class="rl">Prefix Sum<sup>*</sup></span><span class="rb"><span style="width:25%;background:#3d8f6f"></span></span><span class="rv">14</span></a><a class="rr" href="#g-design"><span class="rl">Design<sup>*</sup></span><span class="rb"><span style="width:21%;background:#3d8f6f"></span></span><span class="rv">12</span></a></div><div class="rt"><div class="rtn" style="color:#c08a2a">Medium ROI</div><a class="rr" href="#g-priority-queue"><span class="rl">Priority Queue</span><span class="rb"><span style="width:27%;background:#c08a2a"></span></span><span class="rv">15</span></a><a class="rr" href="#g-monotonic-queue-stack"><span class="rl">Monotonic Queue-Stack<sup>*</sup></span><span class="rb"><span style="width:9%;background:#c08a2a"></span></span><span class="rv">5</span></a><a class="rr" href="#g-recursion-backtracking"><span class="rl">Recursion Backtracking<sup>*</sup></span><span class="rb"><span style="width:29%;background:#c08a2a"></span></span><span class="rv">16</span></a><a class="rr" href="#g-intervals"><span class="rl">Intervals<sup>*</sup></span><span class="rb"><span style="width:12%;background:#c08a2a"></span></span><span class="rv">7</span></a><a class="rr" href="#g-graphs"><span class="rl">Graphs<sup>*</sup></span><span class="rb"><span style="width:7%;background:#c08a2a"></span></span><span class="rv">4</span></a><a class="rr" href="#g-topological-sort"><span class="rl">Topological Sort<sup>*</sup></span><span class="rb"><span style="width:7%;background:#c08a2a"></span></span><span class="rv">4</span></a></div><div class="rt"><div class="rtn" style="color:#a86a3a">Secondary ROI</div><a class="rr" href="#g-tries"><span class="rl">Tries</span><span class="rb"><span style="width:9%;background:#a86a3a"></span></span><span class="rv">5</span></a><a class="rr" href="#g-union-find"><span class="rl">Union Find</span><span class="rb"><span style="width:5%;background:#a86a3a"></span></span><span class="rv">3</span></a></div><div class="rt"><div class="rtn" style="color:#a0524a">Low ROI</div><a class="rr" href="#g-greedy"><span class="rl">Greedy</span><span class="rb"><span style="width:20%;background:#a0524a"></span></span><span class="rv">11</span></a><a class="rr" href="#g-dp"><span class="rl">DP</span><span class="rb"><span style="width:43%;background:#a0524a"></span></span><span class="rv">24</span></a><a class="rr" href="#g-bit-manipulation"><span class="rl">Bit Manipulation<sup>*</sup></span><span class="rb"><span style="width:23%;background:#a0524a"></span></span><span class="rv">13</span></a></div></div>
+<p class="note">Tiers follow the qualitative ROI ranking in <a href="https://algo.monster/problems/stats" target="_blank" rel="noopener">AlgoMonster's interview problem stats</a>: DFS, BFS and two pointers highest; core data structures very high; heaps medium; tries and union-find secondary; greedy and DP low (DP matters more at Google). Patterns marked <sup>*</sup> are not named in that ranking, so their tier is an estimate. Bars show how many of your 419 accepted problems fall in each pattern. This chart is drawn for this file, not copied from AlgoMonster.</p></details><details id="todo" class="todo-sec fold"><summary><h2>Still to solve <span>NeetCode 150: 120/150 · Blind 75: 73/75</span></h2></summary><p class="note">Tick a problem off as you solve it; ticks are saved in this browser. Once it is accepted on LeetCode, it will appear in the main list the next time the file is rebuilt.</p><table><tr><td class="cat">Sliding Window <span>5/6</span></td><td><label class="todo"><input type="checkbox" data-k="minimum-window-substring"><a href="https://leetcode.com/problems/minimum-window-substring/" target="_blank" rel="noopener">Minimum Window Substring</a><span class="bd b75">Blind 75</span></label></td></tr><tr><td class="cat">Stack <span>5/7</span></td><td><label class="todo"><input type="checkbox" data-k="daily-temperatures"><a href="https://leetcode.com/problems/daily-temperatures/" target="_blank" rel="noopener">Daily Temperatures</a></label><label class="todo"><input type="checkbox" data-k="car-fleet"><a href="https://leetcode.com/problems/car-fleet/" target="_blank" rel="noopener">Car Fleet</a></label></td></tr><tr><td class="cat">Trees <span>13/15</span></td><td><label class="todo"><input type="checkbox" data-k="lowest-common-ancestor-of-a-binary-search-tree"><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/" target="_blank" rel="noopener">Lowest Common Ancestor of a Binary Search Tree</a><span class="bd b75">Blind 75</span></label><label class="todo"><input type="checkbox" data-k="count-good-nodes-in-binary-tree"><a href="https://leetcode.com/problems/count-good-nodes-in-binary-tree/" target="_blank" rel="noopener">Count Good Nodes in Binary Tree</a></label></td></tr><tr><td class="cat">Heap / Priority Queue <span>6/7</span></td><td><label class="todo"><input type="checkbox" data-k="design-twitter"><a href="https://leetcode.com/problems/design-twitter/" target="_blank" rel="noopener">Design Twitter</a></label></td></tr><tr><td class="cat">Backtracking <span>8/9</span></td><td><label class="todo"><input type="checkbox" data-k="n-queens"><a href="https://leetcode.com/problems/n-queens/" target="_blank" rel="noopener">N-Queens</a></label></td></tr><tr><td class="cat">Graphs <span>9/13</span></td><td><label class="todo"><input type="checkbox" data-k="surrounded-regions"><a href="https://leetcode.com/problems/surrounded-regions/" target="_blank" rel="noopener">Surrounded Regions</a></label><label class="todo"><input type="checkbox" data-k="walls-and-gates"><a href="https://leetcode.com/problems/walls-and-gates/" target="_blank" rel="noopener">Walls and Gates</a></label><label class="todo"><input type="checkbox" data-k="redundant-connection"><a href="https://leetcode.com/problems/redundant-connection/" target="_blank" rel="noopener">Redundant Connection</a></label><label class="todo"><input type="checkbox" data-k="word-ladder"><a href="https://leetcode.com/problems/word-ladder/" target="_blank" rel="noopener">Word Ladder</a></label></td></tr><tr><td class="cat">Advanced Graphs <span>1/6</span></td><td><label class="todo"><input type="checkbox" data-k="reconstruct-itinerary"><a href="https://leetcode.com/problems/reconstruct-itinerary/" target="_blank" rel="noopener">Reconstruct Itinerary</a></label><label class="todo"><input type="checkbox" data-k="min-cost-to-connect-all-points"><a href="https://leetcode.com/problems/min-cost-to-connect-all-points/" target="_blank" rel="noopener">Min Cost to Connect All Points</a></label><label class="todo"><input type="checkbox" data-k="network-delay-time"><a href="https://leetcode.com/problems/network-delay-time/" target="_blank" rel="noopener">Network Delay Time</a></label><label class="todo"><input type="checkbox" data-k="swim-in-rising-water"><a href="https://leetcode.com/problems/swim-in-rising-water/" target="_blank" rel="noopener">Swim in Rising Water</a></label><label class="todo"><input type="checkbox" data-k="cheapest-flights-within-k-stops"><a href="https://leetcode.com/problems/cheapest-flights-within-k-stops/" target="_blank" rel="noopener">Cheapest Flights Within K Stops</a></label></td></tr><tr><td class="cat">2-D DP <span>4/11</span></td><td><label class="todo"><input type="checkbox" data-k="best-time-to-buy-and-sell-stock-with-cooldown"><a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/" target="_blank" rel="noopener">Best Time to Buy and Sell Stock with Cooldown</a></label><label class="todo"><input type="checkbox" data-k="coin-change-ii"><a href="https://leetcode.com/problems/coin-change-ii/" target="_blank" rel="noopener">Coin Change II</a></label><label class="todo"><input type="checkbox" data-k="interleaving-string"><a href="https://leetcode.com/problems/interleaving-string/" target="_blank" rel="noopener">Interleaving String</a></label><label class="todo"><input type="checkbox" data-k="longest-increasing-path-in-a-matrix"><a href="https://leetcode.com/problems/longest-increasing-path-in-a-matrix/" target="_blank" rel="noopener">Longest Increasing Path in a Matrix</a></label><label class="todo"><input type="checkbox" data-k="distinct-subsequences"><a href="https://leetcode.com/problems/distinct-subsequences/" target="_blank" rel="noopener">Distinct Subsequences</a></label><label class="todo"><input type="checkbox" data-k="burst-balloons"><a href="https://leetcode.com/problems/burst-balloons/" target="_blank" rel="noopener">Burst Balloons</a></label><label class="todo"><input type="checkbox" data-k="regular-expression-matching"><a href="https://leetcode.com/problems/regular-expression-matching/" target="_blank" rel="noopener">Regular Expression Matching</a></label></td></tr><tr><td class="cat">Greedy <span>3/8</span></td><td><label class="todo"><input type="checkbox" data-k="jump-game-ii"><a href="https://leetcode.com/problems/jump-game-ii/" target="_blank" rel="noopener">Jump Game II</a></label><label class="todo"><input type="checkbox" data-k="gas-station"><a href="https://leetcode.com/problems/gas-station/" target="_blank" rel="noopener">Gas Station</a></label><label class="todo"><input type="checkbox" data-k="hand-of-straights"><a href="https://leetcode.com/problems/hand-of-straights/" target="_blank" rel="noopener">Hand of Straights</a></label><label class="todo"><input type="checkbox" data-k="merge-triplets-to-form-target-triplet"><a href="https://leetcode.com/problems/merge-triplets-to-form-target-triplet/" target="_blank" rel="noopener">Merge Triplets to Form Target Triplet</a></label><label class="todo"><input type="checkbox" data-k="valid-parenthesis-string"><a href="https://leetcode.com/problems/valid-parenthesis-string/" target="_blank" rel="noopener">Valid Parenthesis String</a></label></td></tr><tr><td class="cat">Intervals <span>5/6</span></td><td><label class="todo"><input type="checkbox" data-k="minimum-interval-to-include-each-query"><a href="https://leetcode.com/problems/minimum-interval-to-include-each-query/" target="_blank" rel="noopener">Minimum Interval to Include Each Query</a></label></td></tr><tr><td class="cat">Math &amp; Geometry <span>7/8</span></td><td><label class="todo"><input type="checkbox" data-k="detect-squares"><a href="https://leetcode.com/problems/detect-squares/" target="_blank" rel="noopener">Detect Squares</a></label></td></tr></table></details><section id="g-notes" data-g="Notes"><h2>Notes <span>1</span></h2><details class="card" id="p0" data-g="Notes" data-l="" data-s="rabin-karp: rolling hash (your note) horner descending powers"><summary><span class="t">Rabin-Karp: rolling hash (your note)</span><span class="pill">Notes</span></summary><div class="body"><div class="desc"><p class="solh">Version 2 · descending powers (Horner) — preferred</p><p>Weight the window as c0·p^(m-1) + … + c(m-1)·p^0. Slide: subtract leading·p^(m-1), multiply by p, add trailing. No modular inverse, hashes compare directly, <code>regionMatches</code> avoids substring allocation, and using the raw char with base 131 works for any text (not just a–z). Average O(n+m); worst case O(n·m) when there are many true matches (e.g. "aaa" in "aaaa…").</p><pre>// Preferred: descending powers (Horner) — no modular inverse needed
 public static List&lt;Integer&gt; rabinKarp(String text, String pattern) {
     final long P = 131, MOD = 1_000_000_009L;
     int n = text.length(), m = pattern.length();
@@ -3968,42 +3968,33 @@ class Solution {
 <ul>
  <li>The number of nodes in the list is in the range <code>[1, 5 * 10<sup>4</sup>]</code>.</li>
  <li><code>1 &lt;= Node.val &lt;= 1000</code></li>
-</ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
-class Solution {
+</ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
     public void reorderList(ListNode head) {
-        if(head.next == null || head.next.next == null)
-            return;
-        
-        LinkedList&lt;Integer&gt; st = new LinkedList();
-        ListNode l1 = head, l2 = head, next = null;
-        while(l2 != null &amp;&amp; l2.next != null) {            
-            l2 = l2.next.next;
-            l1 = l1.next;
+        if (head == null || head.next == null) return;
+        // 1. find the middle (first middle for even length)
+        ListNode slow = head, fast = head;
+        while (fast.next != null &amp;&amp; fast.next.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
         }
-
-        l2 = l1.next;
-        l1.next = null;
-        while(l2 != null) {
-            st.push(l2.val);
-            l2 = l2.next;
+        // 2. split and reverse the second half
+        ListNode second = slow.next, prev = null;
+        slow.next = null;
+        while (second != null) {
+            ListNode next = second.next;
+            second.next = prev;
+            prev = second;
+            second = next;
         }
-
-
-        l1 = head;
-        l2 = l1;
-        while(!st.isEmpty()) {
-            next = l1.next;
-            l1.next = new ListNode(st.pop(), next);
-            l1 = next;
+        // 3. weave the two halves
+        ListNode first = head;
+        second = prev;
+        while (second != null) {
+            ListNode n1 = first.next, n2 = second.next;
+            first.next = second;
+            second.next = n1;
+            first = n1;
+            second = n2;
         }
     }
 }</pre></div></div></details></section><section id="g-prefix-sum" data-g="Prefix Sum"><h2>Prefix Sum <span>14</span></h2><details class="card" data-x="5" data-d="M" id="p73" data-g="Prefix Sum" data-l="" data-s="count vowel strings in ranges prefix sum" data-sx="11"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Count Vowel Strings in Ranges</span><span class="pill">Prefix Sum</span><!--px--><!--/px--><a class="lc" href="https://leetcode.com/problems/count-vowel-strings-in-ranges/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>You are given a <strong>0-indexed</strong> array of strings <code>words</code> and a 2D array of integers <code>queries</code>.</p>
@@ -4417,39 +4408,32 @@ and so on.
 	<li><code>1 &lt;= w[i] &lt;= 10<sup>5</sup></code></li>
 	<li><code>pickIndex</code> will be called at most <code>10<sup>4</sup></code> times.</li>
 </ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
-    int[] prefix;
-    private final int totalWeight;
+    private final int[] prefix;
     private final Random random = new Random();
+
     public Solution(int[] w) {
         prefix = new int[w.length];
-        int totalWeight = w[0];
-        for(int i=1; i &lt; w.length; i++) {
-            prefix[i] = prefix[i-1]+w[i];
+        prefix[0] = w[0];
+        for (int i = 1; i &lt; w.length; i++) {
+            prefix[i] = prefix[i - 1] + w[i];
         }
-        this.totalWeight = prefix[w.length-1];
     }
-    
+
     public int pickIndex() {
-        int random = random.nextInt(totalWeight);
-        int left = 0, right = prefix.length-1;
-        // find leftmost element where prefix[i] &gt; target
-        while(left &lt; right) {
-            int mid = left+(right-left)/2;
-            if(random &lt; prefix[mid]) {
+        int target = random.nextInt(prefix[prefix.length - 1]);   // 0 .. total-1
+        int left = 0, right = prefix.length - 1;
+        // find leftmost index where prefix[i] &gt; target
+        while (left &lt; right) {
+            int mid = left + (right - left) / 2;
+            if (target &lt; prefix[mid]) {
                 right = mid;
             } else {
-                left = mid+1;
+                left = mid + 1;
             }
         }
         return left;
     }
-}
-
-/**
- * Your Solution object will be instantiated and called as such:
- * Solution obj = new Solution(w);
- * int param_1 = obj.pickIndex();
- */</pre></div></div></details><details class="card" data-x="5 51" data-d="E" id="p82" data-g="Prefix Sum" data-l="" data-s="range sum query - immutable prefix sum design" data-sx="18"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Range Sum Query - Immutable</span><span class="pill">Prefix Sum</span><!--px--><span class="ptg" data-t="51">Design</span><!--/px--><a class="lc" href="https://leetcode.com/problems/range-sum-query-immutable/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Given an integer array <code>nums</code>, handle multiple queries of the following type:</p>
+}</pre></div></div></details><details class="card" data-x="5 51" data-d="E" id="p82" data-g="Prefix Sum" data-l="" data-s="range sum query - immutable prefix sum design" data-sx="18"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Range Sum Query - Immutable</span><span class="pill">Prefix Sum</span><!--px--><span class="ptg" data-t="51">Design</span><!--/px--><a class="lc" href="https://leetcode.com/problems/range-sum-query-immutable/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Given an integer array <code>nums</code>, handle multiple queries of the following type:</p>
 <ol>
  <li>Calculate the <strong>sum</strong> of the elements of <code>nums</code> between indices <code>left</code> and <code>right</code> <strong>inclusive</strong> where <code>left &lt;= right</code>.</li>
 </ol>
@@ -4821,18 +4805,16 @@ If we add all these together we get 1 + 4 + 2 + 5 + 3 + 7 + 11 + 10 + 15 = 58</p
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> Could you do it without extra space and in <code>O(n)</code> runtime? You may assume the returned list does not count as extra space.</p></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
     public List&lt;Integer&gt; findDisappearedNumbers(int[] nums) {
-        for(int i=0; i &lt; nums.length; i++) {
-            int index = Math.abs(nums[i])-1;
-            if(nums[index] &gt; 0) {
-                nums[index] *=-1;
+        for (int i = 0; i &lt; nums.length; i++) {
+            int index = Math.abs(nums[i]) - 1;
+            if (nums[index] &gt; 0) {
+                nums[index] *= -1;   // mark value index+1 as seen
             }
         }
-        System.out.println(Arrays.toString(nums));
-        
         List&lt;Integer&gt; missing = new ArrayList&lt;&gt;();
-        for(int i=0;i&lt;nums.length;i++) 
-            if(nums[i] &gt; 0)
-                missing.add(i+1);
+        for (int i = 0; i &lt; nums.length; i++)
+            if (nums[i] &gt; 0)
+                missing.add(i + 1);
         return missing;
     }
 }</pre></div></div></details><details class="card" data-x="1" data-d="E" id="p92" data-g="Hashing" data-l="" data-s="find the difference of two arrays arrays &amp; hashing" data-sx="21"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Find the Difference of Two Arrays</span><span class="pill">Hashing</span><!--px--><span class="ptg" data-t="1">Arrays &amp; Hashing</span><!--/px--><a class="lc" href="https://leetcode.com/problems/find-the-difference-of-two-arrays/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Given two <strong>0-indexed</strong> integer arrays <code>nums1</code> and <code>nums2</code>, return <em>a list</em> <code>answer</code> <em>of size</em> <code>2</code> <em>where:</em></p>
@@ -8935,53 +8917,36 @@ It can be proven that the minimum number of steps needed is 2.
                 return false;
         return true;
     }
-}</pre></div></div></details><details class="card" data-x="2 5 11 12 13 14 32" data-d="M" id="p169" data-g="Intervals" data-l="b75 nc150" data-s="meeting rooms ii two pointers prefix sum intervals line sweep / difference array greedy sorting heap / priority queue" data-sx="101"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Meeting Rooms II</span><span class="bd b75">Blind 75</span><span class="bd nc">NeetCode 150</span><span class="pill">Intervals</span><!--px--><span class="ptg" data-t="2">Two Pointers</span><span class="ptg" data-t="5">Prefix Sum</span><span class="ptg" data-t="12">Line Sweep / Difference Array</span><span class="ptg" data-t="13">Greedy</span><span class="ptg" data-t="14">Sorting</span><!--/px--><a class="lc" href="https://leetcode.com/problems/meeting-rooms-ii/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
+}</pre></div></div></details><details class="card" data-x="2 5 11 12 13 14 32" data-d="M" id="p169" data-g="Intervals" data-l="b75 nc150" data-s="meeting rooms ii two pointers prefix sum intervals line sweep / difference array greedy sorting heap / priority queue" data-sx="101"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Meeting Rooms II</span><span class="bd b75">Blind 75</span><span class="bd nc">NeetCode 150</span><span class="pill">Intervals</span><!--px--><span class="ptg" data-t="2">Two Pointers</span><span class="ptg" data-t="5">Prefix Sum</span><span class="ptg" data-t="12">Line Sweep / Difference Array</span><span class="ptg" data-t="13">Greedy</span><span class="ptg" data-t="14">Sorting</span><!--/px--><a class="lc" href="https://leetcode.com/problems/meeting-rooms-ii/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution 1 · java</div><pre class="code">class Solution {
     public int minMeetingRooms(int[][] intervals) {
         int length = intervals.length;
         int[] startTimes = new int[length];
         int[] endTimes = new int[length];
-        
-        int i=0;
-        for(int[] interval: intervals) {
+        int i = 0;
+        for (int[] interval : intervals) {
             startTimes[i] = interval[0];
             endTimes[i++] = interval[1];
         }
-        
         Arrays.sort(startTimes);
         Arrays.sort(endTimes);
-        
-        int start=0, end = 0, requiredRooms=0;
-        /*
-        while(start &lt; length) {
-            if(startTimes[start] &gt;= endTimes[end] ) {
-                requiredRooms--;
-                end++;
+        int start = 0, end = 0, requiredRooms = 0;
+        while (start &lt; length) {
+            if (startTimes[start] &lt; endTimes[end]) {
+                requiredRooms++;   // no meeting has ended yet: need another room
+            } else {
+                end++;             // a meeting ended, reuse its room
             }
-            
-            requiredRooms++;
             start++;
         }
-        */
-	 while (start &lt; length) {
-            if (startTimes[start] &lt; endTimes[end]) {
-                roomsNeeded++;
-            } else {
-                 end++;  // meeting ended, room freed
-            }
-            start++;
-	 }
         return requiredRooms;
     }
-}
-
-class Solution {
+}</pre></div><div class="sol"><div class="solh">Solution 2 · java</div><pre class="code">class Solution {
     public int minMeetingRooms(int[][] intervals) {
-        if(intervals == null || intervals.length == 0) return 0;
-        Arrays.sort(intervals, (a,b) -&gt; (a[0]-b[0]));
-
-        PriorityQueue&lt;Integer&gt; minHeap = new PriorityQueue&lt;&gt;();
-        for(int[] interval: intervals) {
-            if(!minHeap.isEmpty() &amp;&amp; interval[0] &gt;= minHeap.peek()) {
+        if (intervals == null || intervals.length == 0) return 0;
+        Arrays.sort(intervals, (a, b) -&gt; Integer.compare(a[0], b[0]));
+        PriorityQueue&lt;Integer&gt; minHeap = new PriorityQueue&lt;&gt;();   // end times of rooms in use
+        for (int[] interval : intervals) {
+            if (!minHeap.isEmpty() &amp;&amp; interval[0] &gt;= minHeap.peek()) {
                 minHeap.poll();
             }
             minHeap.offer(interval[1]);
@@ -11765,22 +11730,24 @@ Another possible subsequence is [4, 3].
 	<li><code>1 &lt;= nums.length &lt;= 1000</code></li>
 	<li><code>-10<sup>5</sup>&nbsp;&lt;= nums[i] &lt;= 10<sup>5</sup></code></li>
 	<li><code>1 &lt;= k &lt;= nums.length</code></li>
-</ul></div><div class="sol"><div class="solh">Solution 1 · java</div><pre class="code"> public int[] maxSubsequence(int[] nums, int k) {
+</ul></div><div class="sol"><div class="solh">Solution 1 · java</div><pre class="code">class Solution {
+    public int[] maxSubsequence(int[] nums, int k) {
         int n = nums.length;
-        Integer[] indices = new int[n];
-        for(int i=0; i &lt; n; i++) indices[i]=i;
-        Arrays.sort(indices, (a,b)-&gt;(nums[b]-nums[a]);
-        int[] topK = Arrays.copyOfRange(indices, 0, k);
+        Integer[] indices = new Integer[n];
+        for (int i = 0; i &lt; n; i++) indices[i] = i;
+        // indices of the k largest values
+        Arrays.sort(indices, (a, b) -&gt; Integer.compare(nums[b], nums[a]));
+        int[] topK = new int[k];
+        for (int i = 0; i &lt; k; i++) topK[i] = indices[i];
+        // restore original order
         Arrays.sort(topK);
-
         int[] result = new int[k];
-        List&lt;int[]&gt; topK = new ArrayList&lt;&gt;(pq);
-        topK.sort(Comparator.comparingInt(a -&gt; a[0]));
-        for(int i = 0; i &lt; k; i++) {
+        for (int i = 0; i &lt; k; i++) {
             result[i] = nums[topK[i]];
         }
         return result;
-    }</pre></div><div class="sol"><div class="solh">Solution 2 · java</div><pre class="code">class Solution {
+    }
+}</pre></div><div class="sol"><div class="solh">Solution 2 · java</div><pre class="code">class Solution {
     public int[] maxSubsequence(int[] nums, int k) {
         Comparator&lt;int[]&gt; comparator = Comparator
                                 .comparingInt((int[] a) -&gt; a[1])
@@ -12713,27 +12680,25 @@ The rows ordered from weakest to strongest are [0,2,3,1].
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> Your algorithm's time complexity must be better than <code>O(n log n)</code>, where n is the array's size.</p></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
     public int[] topKFrequent(int[] nums, int k) {
-        int max = Integer.MIN_VALUE, min = Integer.MAX_VALUE;
-        for(int num: nums) {
-            max = Math.max(max, num);
-            min = Math.min(min, num);
+        Map&lt;Integer, Integer&gt; counts = new HashMap&lt;&gt;();
+        for (int num : nums) counts.merge(num, 1, Integer::sum);
+        // bucket[f] = values that appear exactly f times
+        List&lt;Integer&gt;[] buckets = new List[nums.length + 1];
+        for (Map.Entry&lt;Integer, Integer&gt; e : counts.entrySet()) {
+            int f = e.getValue();
+            if (buckets[f] == null) buckets[f] = new ArrayList&lt;&gt;();
+            buckets[f].add(e.getKey());
         }
-        int[] hash = new int[max-min+1];
-        for(int num: nums) {
-            hash[num-min]++;
+        int[] result = new int[k];
+        int idx = 0;
+        for (int f = nums.length; f &gt; 0 &amp;&amp; idx &lt; k; f--) {
+            if (buckets[f] == null) continue;
+            for (int value : buckets[f]) {
+                if (idx == k) break;
+                result[idx++] = value;
+            }
         }
-
-        int[][] pairs = new int[hash.length][2];
-        for(int i=0; i &lt; hash.length; i++) {
-            pairs[i][0]=i+min;
-            pairs[i][1]=hash[i];
-        }
-
-        Arrays.sort(pairs, (a,b) -&gt; b[1]-a[1]);
-        int[] kLargest= new int[k];
-        for(int i=0; i &lt; k; i++)
-            kLargest[i]=pairs[i][0];
-        return kLargest;
+        return result;
     }
 }</pre></div></div></details></section><section id="g-trees" data-g="Trees"><h2>Trees <span>56</span></h2><details class="card" data-x="1 21 24 25" data-d="M" id="p237" data-g="Trees" data-l="" data-s="all nodes distance k in binary tree arrays &amp; hashing trees dfs bfs" data-sx="35"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">All Nodes Distance K in Binary Tree</span><span class="pill">Trees</span><!--px--><span class="ptg" data-t="1">Arrays &amp; Hashing</span><span class="ptg" data-t="24">DFS</span><span class="ptg" data-t="25">BFS</span><!--/px--><a class="lc" href="https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Given the <code>root</code> of a binary tree, the value of a target node <code>target</code>, and an integer <code>k</code>, return <em>an array of the values of all nodes that have a distance </em><code>k</code><em> from the target node.</em></p>
 <p>You can return the answer in <strong>any order</strong>.</p>
@@ -16363,49 +16328,17 @@ class Solution {
  <li><code>Node.val</code> is unique for each node.</li>
  <li>There are no repeated edges and no self-loops in the graph.</li>
  <li>The Graph is connected and all nodes can be visited starting from the given node.</li>
-</ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">/*
-// Definition for a Node.
-class Node {
-    public int val;
-    public List&lt;Node&gt; neighbors;
-    public Node() {
-        val = 0;
-        neighbors = new ArrayList&lt;Node&gt;();
-    }
-    public Node(int _val) {
-        val = _val;
-        neighbors = new ArrayList&lt;Node&gt;();
-    }
-    public Node(int _val, ArrayList&lt;Node&gt; _neighbors) {
-        val = _val;
-        neighbors = _neighbors;
-    }
-}
-*/
+</ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
+    private final Map&lt;Node, Node&gt; clones = new HashMap&lt;&gt;();
 
-class Solution {
-    private Map&lt;Node, Node&gt; clones = new HashMap&lt;&gt;();
     public Node cloneGraph(Node root) {
-        try {
-            Callable&lt;Node&gt; func = () -&gt; solve(root);
-            FutureTask&lt;Node&gt; task = new FutureTask(func);
-            new Thread(task).start();
-            return task.get();
-        } catch(Exception ex) {
-            return null;
-        }
-    }
-    
-    public Node solve(Node root) {
-        if(root == null) return root;
-        if(clones.containsKey(root)) return clones.get(root);
-        
+        if (root == null) return null;
+        if (clones.containsKey(root)) return clones.get(root);
         Node clone = new Node(root.val);
-        clones.put(root, clone);
-        for(Node neighbor: root.neighbors) {
+        clones.put(root, clone);              // register before recursing (handles cycles)
+        for (Node neighbor : root.neighbors) {
             clone.neighbors.add(cloneGraph(neighbor));
         }
-
         return clone;
     }
 }</pre></div></div></details><details class="card" data-x="2 27" data-d="M" id="p294" data-g="Graphs" data-l="" data-s="find the celebrity two pointers graphs" data-sx="20"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Find the Celebrity</span><span class="pill">Graphs</span><!--px--><span class="ptg" data-t="2">Two Pointers</span><!--/px--><a class="lc" href="https://leetcode.com/problems/find-the-celebrity/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution · java</div><pre class="code">/* The knows API is defined in the parent class Relation.
@@ -16577,84 +16510,103 @@ public class Solution extends Relation {
         return false;
     }
 }</pre></div></div></details><details class="card" data-x="24 25 27 29" data-d="M" id="p298" data-g="Union Find" data-l="b75 nc150" data-s="graph valid tree dfs bfs graphs union find" data-sx="26"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Graph Valid Tree</span><span class="bd b75">Blind 75</span><span class="bd nc">NeetCode 150</span><span class="pill">Union Find</span><!--px--><span class="ptg" data-t="24">DFS</span><span class="ptg" data-t="25">BFS</span><span class="ptg" data-t="27">Graphs</span><!--/px--><a class="lc" href="https://leetcode.com/problems/graph-valid-tree/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class UnionFind {
-    private int[] parent;
-    
+    private final int[] parent;
+    private final int[] size;
+    private int components;
+
     public UnionFind(int n) {
         parent = new int[n];
-        for(int i=0; i &lt; n; i++) {
+        size = new int[n];
+        components = n;
+        for (int i = 0; i &lt; n; i++) {
             parent[i] = i;
+            size[i] = 1;
         }
     }
-    
+
     public int find(int i) {
-        while(parent[i] != i) {
+        while (parent[i] != i) {
+            parent[i] = parent[parent[i]];   // path compression (halving)
             i = parent[i];
         }
         return i;
     }
-    
+
     public boolean union(int i, int j) {
         int ri = find(i);
         int rj = find(j);
-        
-        if(ri == rj) 
-            return false;
-        
-        parent[rj]=ri;
+        if (ri == rj) return false;
+        if (size[ri] &lt; size[rj]) {            // union by size: attach smaller tree
+            int t = ri; ri = rj; rj = t;
+        }
+        parent[rj] = ri;
+        size[ri] += size[rj];
+        components--;
         return true;
     }
+
+    public int components() {
+        return components;
+    }
 }
+
 class Solution {
     public boolean validTree(int n, int[][] edges) {
-       if(edges.length != n-1)
-           return false;
-        
+        if (edges.length != n - 1) return false;   // a tree has exactly n-1 edges
         UnionFind unionFind = new UnionFind(n);
-        for(int[] edge: edges) {
-            if(!unionFind.union(edge[0], edge[1])) 
-                return false;
+        for (int[] edge : edges) {
+            if (!unionFind.union(edge[0], edge[1])) return false;   // cycle
         }
         return true;
     }
 }</pre></div></div></details><details class="card" data-x="24 25 27 29" data-d="M" id="p299" data-g="Union Find" data-l="b75 nc150" data-s="number of connected components in an undirected graph dfs bfs graphs union find" data-sx="26"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Number of Connected Components in an Undirected Graph</span><span class="bd b75">Blind 75</span><span class="bd nc">NeetCode 150</span><span class="pill">Union Find</span><!--px--><span class="ptg" data-t="24">DFS</span><span class="ptg" data-t="25">BFS</span><span class="ptg" data-t="27">Graphs</span><!--/px--><a class="lc" href="https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class UnionFind {
-    private int[] parent;
-    
+    private final int[] parent;
+    private final int[] size;
+    private int components;
+
     public UnionFind(int n) {
         parent = new int[n];
-        for(int i=0; i &lt; n; i++) {
+        size = new int[n];
+        components = n;
+        for (int i = 0; i &lt; n; i++) {
             parent[i] = i;
+            size[i] = 1;
         }
     }
-    
+
     public int find(int i) {
-        while(parent[i] != i) {
+        while (parent[i] != i) {
+            parent[i] = parent[parent[i]];   // path compression (halving)
             i = parent[i];
         }
         return i;
     }
-    
+
     public boolean union(int i, int j) {
         int ri = find(i);
         int rj = find(j);
-        
-        if(ri == rj) 
-            return false;
-        
-        parent[rj]=ri;
+        if (ri == rj) return false;
+        if (size[ri] &lt; size[rj]) {            // union by size: attach smaller tree
+            int t = ri; ri = rj; rj = t;
+        }
+        parent[rj] = ri;
+        size[ri] += size[rj];
+        components--;
         return true;
+    }
+
+    public int components() {
+        return components;
     }
 }
 
 class Solution {
     public int countComponents(int n, int[][] edges) {
         UnionFind unionFind = new UnionFind(n);
-        for(int[] edge: edges) {
-            unionFind.union(edge[0],edge[1]);
+        for (int[] edge : edges) {
+            unionFind.union(edge[0], edge[1]);
         }
-        Set&lt;Integer&gt; set = new HashSet&lt;&gt;();
-        for(int i=0; i&lt;n;i++) 
-            set.add(unionFind.find(i));
-        return set.size();
+        return unionFind.components();
     }
 }</pre></div></div></details></section><section id="g-tries" data-g="Tries"><h2>Tries <span>5</span></h2><details class="card" data-x="23 24 51" data-d="M" id="p300" data-g="Tries" data-l="b75 nc150" data-s="design add and search words data structure tries dfs design" data-sx="17"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Design Add and Search Words Data Structure</span><span class="bd b75">Blind 75</span><span class="bd nc">NeetCode 150</span><span class="pill">Tries</span><!--px--><span class="ptg" data-t="24">DFS</span><span class="ptg" data-t="51">Design</span><!--/px--><a class="lc" href="https://leetcode.com/problems/design-add-and-search-words-data-structure/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Design a data structure that supports adding new words and finding if a string matches any previously added string.</p>
 <p>Implement the <code>WordDictionary</code> class:</p>
@@ -17305,7 +17257,7 @@ Window position                Max
         }
         return result;
     }
-}</pre></div></div></details></section><section id="g-stack" data-g="Stack"><h2>Stack <span>19</span></h2><details class="card" data-x="6 19" data-d="M" id="p310" data-g="Stack" data-l="" data-s="asteroid collision stack simulation &amp; matrix" data-sx="30"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Asteroid Collision</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="19">Simulation &amp; Matrix</span><!--/px--><a class="lc" href="https://leetcode.com/problems/asteroid-collision/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>We are given an array <code>asteroids</code> of integers representing asteroids in a row. The indices of the asteriod in the array represent their relative position in space.</p>
+}</pre></div></div></details></section><section id="g-stack" data-g="Stack"><h2>Stack <span>18</span></h2><details class="card" data-x="6 19" data-d="M" id="p310" data-g="Stack" data-l="" data-s="asteroid collision stack simulation &amp; matrix" data-sx="30"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Asteroid Collision</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="19">Simulation &amp; Matrix</span><!--/px--><a class="lc" href="https://leetcode.com/problems/asteroid-collision/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>We are given an array <code>asteroids</code> of integers representing asteroids in a row. The indices of the asteriod in the array represent their relative position in space.</p>
 <p>For each asteroid, the absolute value represents its size, and the sign represents its direction (positive meaning right, negative meaning left). Each asteroid moves at the same speed.</p>
 <p>Find out the state of the asteroids after all collisions. If two asteroids meet, the smaller one will explode. If both are the same size, both will explode. Two asteroids moving in the same direction will never meet.</p>
 <p>&nbsp;</p>
@@ -17454,75 +17406,6 @@ Since the record is empty, the total sum is 0.
         return result;
     }
 }</pre></div></div></details><details class="card" data-x="6 18" data-d="M" id="p312" data-g="Stack" data-l="" data-s="basic calculator ii stack math &amp; geometry" data-sx="26"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Basic Calculator II</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="18">Math &amp; Geometry</span><!--/px--><a class="lc" href="https://leetcode.com/problems/basic-calculator-ii/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Given a string <code>s</code> which represents an expression, <em>evaluate this expression and return its value</em>.&nbsp;</p>
-
-<p>The integer division should truncate toward zero.</p>
-
-<p>You may assume that the given expression is always valid. All intermediate results will be in the range of <code>[-2<sup>31</sup>, 2<sup>31</sup> - 1]</code>.</p>
-
-<p><strong>Note:</strong> You are not allowed to use any built-in function which evaluates strings as mathematical expressions, such as <code>eval()</code>.</p>
-
-<p>&nbsp;</p>
-<p><strong>Example 1:</strong></p>
-<pre><strong>Input:</strong> s = "3+2*2"
-<strong>Output:</strong> 7
-</pre><p><strong>Example 2:</strong></p>
-<pre><strong>Input:</strong> s = " 3/2 "
-<strong>Output:</strong> 1
-</pre><p><strong>Example 3:</strong></p>
-<pre><strong>Input:</strong> s = " 3+5 / 2 "
-<strong>Output:</strong> 5
-</pre>
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
-
-<ul>
-	<li><code>1 &lt;= s.length &lt;= 3 * 10<sup>5</sup></code></li>
-	<li><code>s</code> consists of integers and operators <code>('+', '-', '*', '/')</code> separated by some number of spaces.</li>
-	<li><code>s</code> represents <strong>a valid expression</strong>.</li>
-	<li>All the integers in the expression are non-negative integers in the range <code>[0, 2<sup>31</sup> - 1]</code>.</li>
-	<li>The answer is <strong>guaranteed</strong> to fit in a <strong>32-bit integer</strong>.</li>
-</ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
-    public int calculate(String s) {
-        char[] arr = s.toCharArray();
-        int n = arr.length;
-
-        int token=0;
-        char prevSign = &#x27;+&#x27;;
-        int lastToken = 0;
-        int result = 0;
-        for(int i = 0; i &lt; n; i++) {
-            if(arr[i] == &#x27; &#x27; &amp;&amp; i != n-1) 
-                continue;
-            
-            if(arr[i] &gt; 47 &amp;&amp; arr[i] &lt; 58) {
-                token = token*10+(arr[i]-&#x27;0&#x27;);
-                if(i != n-1) 
-                    continue;
-            }
-
-            switch(prevSign) {
-                case &#x27;+&#x27;:
-                    result += lastToken;
-                    lastToken = token;
-                    break;
-                case &#x27;-&#x27;:
-                    result += lastToken;
-                    lastToken = -token;
-                    break;
-                case &#x27;*&#x27;:
-                    lastToken *= token;
-                    break;
-                case &#x27;/&#x27;:
-                    lastToken /= token;
-                    break;
-            }
-            
-            prevSign = arr[i];
-            token = 0;
-        }
-        return result+lastToken;
-    }
-}</pre></div></div></details><details class="card" data-x="6 18" data-d="M" id="p313" data-g="Stack" data-l="" data-s="basic calculator ii stack math &amp; geometry" data-sx="26"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Basic Calculator II</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="18">Math &amp; Geometry</span><!--/px--><a class="lc" href="https://leetcode.com/problems/basic-calculator-ii/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Given a string <code>s</code> which represents an expression, <em>evaluate this expression and return its value</em>.&nbsp;</p>
 
 <p>The integer division should truncate toward zero.</p>
 
@@ -17851,39 +17734,30 @@ myQueue.empty(); // return false
 </ul>
 <p>&nbsp;</p>
 <p><strong>Follow-up:</strong> Can you implement the queue such that each operation is <strong><a href=https://en.wikipedia.org/wiki/Amortized_analysis target=_blank>amortized</a></strong> <code>O(1)</code> time complexity? In other words, performing <code>n</code> operations will take overall <code>O(n)</code> time even if one of those operations may take longer.</p></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class MyQueue {
-    Stack&lt;Integer&gt; stack;
+    private final Deque&lt;Integer&gt; in = new ArrayDeque&lt;&gt;();    // receives pushes
+    private final Deque&lt;Integer&gt; out = new ArrayDeque&lt;&gt;();   // serves pops in FIFO order
 
-    public MyQueue() {
-        stack = new Stack&lt;&gt;();
-    }
-    
     public void push(int x) {
-        stack.push(x);
+        in.push(x);
     }
-    
-    public int pop() {
-        int popped = stack.elementAt(0);
-        stack.removeElementAt(0);
-        return popped;
-    }
-    
-    public int peek() {
-        return stack.elementAt(0);
-    }
-    
-    public boolean empty() {
-        return stack.isEmpty();
-    }
-}
 
-/**
- * Your MyQueue object will be instantiated and called as such:
- * MyQueue obj = new MyQueue();
- * obj.push(x);
- * int param_2 = obj.pop();
- * int param_3 = obj.peek();
- * boolean param_4 = obj.empty();
- */</pre></div></div></details><details class="card" data-x="6 51" data-d="E" id="p318" data-g="Stack" data-l="" data-s="implement stack using queues stack design" data-sx="13"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Implement Stack using Queues</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="51">Design</span><!--/px--><a class="lc" href="https://leetcode.com/problems/implement-stack-using-queues/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Implement a last-in-first-out (LIFO) stack using only two queues. The implemented stack should support all the functions of a normal stack (<code>push</code>, <code>top</code>, <code>pop</code>, and <code>empty</code>).</p>
+    public int pop() {
+        peek();
+        return out.pop();
+    }
+
+    public int peek() {
+        if (out.isEmpty()) {
+            // move only when out is empty: each element moves once ⇒ amortised O(1)
+            while (!in.isEmpty()) out.push(in.pop());
+        }
+        return out.peek();
+    }
+
+    public boolean empty() {
+        return in.isEmpty() &amp;&amp; out.isEmpty();
+    }
+}</pre></div></div></details><details class="card" data-x="6 51" data-d="E" id="p318" data-g="Stack" data-l="" data-s="implement stack using queues stack design" data-sx="13"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Implement Stack using Queues</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="51">Design</span><!--/px--><a class="lc" href="https://leetcode.com/problems/implement-stack-using-queues/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Implement a last-in-first-out (LIFO) stack using only two queues. The implemented stack should support all the functions of a normal stack (<code>push</code>, <code>top</code>, <code>pop</code>, and <code>empty</code>).</p>
 <p>Implement the <code>MyStack</code> class:</p>
 <ul>
  <li><code>void push(int x)</code> Pushes element x to the top of the stack.</li>
@@ -17921,36 +17795,28 @@ myStack.empty(); // return False
 </ul>
 <p>&nbsp;</p>
 <p><strong>Follow-up:</strong> Can you implement the stack using only one queue?</p></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class MyStack {
-    private LinkedList&lt;Integer&gt; qu;
-    public MyStack() {
-        qu = new LinkedList&lt;&gt;();
-    }
-    
-    public void push(int x) {
-        qu.addLast(x);
-    }
-    
-    public int pop() {
-        return qu.removeLast();
-    }
-    
-    public int top() {
-        return qu.peekLast();
-    }
-    
-    public boolean empty() {
-        return qu.isEmpty();
-    }
-}
+    private final Queue&lt;Integer&gt; queue = new ArrayDeque&lt;&gt;();
 
-/**
- * Your MyStack object will be instantiated and called as such:
- * MyStack obj = new MyStack();
- * obj.push(x);
- * int param_2 = obj.pop();
- * int param_3 = obj.top();
- * boolean param_4 = obj.empty();
- */</pre></div></div></details><details class="card" data-x="6 51" data-d="M" id="p319" data-g="Stack" data-l="nc150" data-s="min stack stack design" data-sx="13"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Min Stack</span><span class="bd nc">NeetCode 150</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="51">Design</span><!--/px--><a class="lc" href="https://leetcode.com/problems/min-stack/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Design a stack that supports push, pop, top, and retrieving the minimum element in constant time.</p>
+    public void push(int x) {
+        queue.offer(x);
+        // rotate the older elements behind x so x is at the front
+        for (int i = 1; i &lt; queue.size(); i++) {
+            queue.offer(queue.poll());
+        }
+    }
+
+    public int pop() {
+        return queue.poll();
+    }
+
+    public int top() {
+        return queue.peek();
+    }
+
+    public boolean empty() {
+        return queue.isEmpty();
+    }
+}</pre></div></div></details><details class="card" data-x="6 51" data-d="M" id="p319" data-g="Stack" data-l="nc150" data-s="min stack stack design" data-sx="13"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Min Stack</span><span class="bd nc">NeetCode 150</span><span class="pill">Stack</span><!--px--><span class="ptg" data-t="51">Design</span><!--/px--><a class="lc" href="https://leetcode.com/problems/min-stack/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>Design a stack that supports push, pop, top, and retrieving the minimum element in constant time.</p>
 <p>Implement the <code>MinStack</code> class:</p>
 <ul>
  <li><code>MinStack()</code> initializes the stack object.</li>
@@ -18806,24 +18672,11 @@ class Solution {
  <li><code>-1000 &lt;= Node.val &lt;= 1000</code></li>
  <li>The value of each node in the list is <strong>unique</strong>.</li>
  <li>The <code>node</code> to be deleted is <strong>in the list</strong> and is <strong>not a tail</strong> node.</li>
-</ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode(int x) { val = x; }
- * }
- */
-class Solution {
+</ul></div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class Solution {
     public void deleteNode(ListNode node) {
-        ListNode prev = null;
-        while(node.next != null) {
-            node.val = node.next.val;
-            prev = node;
-            node = node.next;
-        }
-        
-        prev.next = null;
+        // node is never the tail: copy the next value and unlink the next node, O(1)
+        node.val = node.next.val;
+        node.next = node.next.next;
     }
 }</pre></div></div></details><details class="card" data-x="8 24" data-d="M" id="p334" data-g="Linked List" data-l="" data-s="flatten a multilevel doubly linked list linked list dfs" data-sx="16"><summary><!--px--><span class="df dM" title="Medium">M</span><!--/px--><span class="t">Flatten a Multilevel Doubly Linked List</span><span class="pill">Linked List</span><!--px--><span class="ptg" data-t="24">DFS</span><!--/px--><a class="lc" href="https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc"><p>You are given a doubly linked list, which contains nodes that have a next pointer, a previous pointer, and an additional <strong>child pointer</strong>. This child pointer may or may not point to a separate doubly linked list, also containing these special nodes. These child lists may have one or more children of their own, and so on, to produce a <strong>multilevel data structure</strong> as shown in the example below.</p>
 <p>Given the <code>head</code> of the first level of the list, <strong>flatten</strong> the list so that all the nodes appear in a single-level, doubly linked list. Let <code>curr</code> be a node with a child list. The nodes in the child list should appear <strong>after</strong> <code>curr</code> and <strong>before</strong> <code>curr.next</code> in the flattened list.</p>
@@ -20794,42 +20647,25 @@ freqStack.pop();   // return 4, as 4, 5 and 7 is the most frequent, but 4 is clo
         return val;
     }
 }</pre></div></div></details><details class="card" data-x="51" data-d="E" id="p359" data-g="Design" data-l="" data-s="moving average from data stream design" data-sx="7"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Moving Average from Data Stream</span><span class="pill">Design</span><!--px--><!--/px--><a class="lc" href="https://leetcode.com/problems/moving-average-from-data-stream/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class MovingAverage {
-    int[] qu;
-    int size, counter;
-    double sum;
-    int head;
+    private final int[] window;   // circular buffer
+    private final int size;
+    private int count;            // values seen so far
+    private int head;             // next slot to overwrite
+    private double sum;
 
     public MovingAverage(int size) {
         this.size = size;
-        this.qu = new int[size];
-        
-        this.counter = 0;
-        this.sum = 0.0;
-        this.head = 0;
+        this.window = new int[size];
     }
 
     public double next(int val) {
         count++;
-        sum += val - qu[head];
-        qu[head++] = val;
-        head %= size;
-        return sum/Math.min(count, size);
+        sum += val - window[head];   // drop the oldest value (0 while the buffer fills)
+        window[head] = val;
+        head = (head + 1) % size;
+        return sum / Math.min(count, size);
     }
-    
-    public double nextII(int val) {
-        ++counter;
-        head %= size;
-        sum += -qu[head]+val;
-        qu[head++] = val;
-        return (sum)/Math.min(counter, size);
-    }
-}
-
-/**
- * Your MovingAverage object will be instantiated and called as such:
- * MovingAverage obj = new MovingAverage(size);
- * double param_1 = obj.next(val);
- */</pre></div></div></details><details class="card" data-x="1 2 51" data-d="E" id="p360" data-g="Design" data-l="" data-s="two sum iii - data structure design arrays &amp; hashing two pointers design" data-sx="41"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Two Sum III - Data structure design</span><span class="pill">Design</span><!--px--><span class="ptg" data-t="1">Arrays &amp; Hashing</span><span class="ptg" data-t="2">Two Pointers</span><!--/px--><a class="lc" href="https://leetcode.com/problems/two-sum-iii-data-structure-design/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class TwoSum {
+}</pre></div></div></details><details class="card" data-x="1 2 51" data-d="E" id="p360" data-g="Design" data-l="" data-s="two sum iii - data structure design arrays &amp; hashing two pointers design" data-sx="41"><summary><!--px--><span class="df dE" title="Easy">E</span><!--/px--><span class="t">Two Sum III - Data structure design</span><span class="pill">Design</span><!--px--><span class="ptg" data-t="1">Arrays &amp; Hashing</span><span class="ptg" data-t="2">Two Pointers</span><!--/px--><a class="lc" href="https://leetcode.com/problems/two-sum-iii-data-structure-design/" target="_blank" rel="noopener">Open on LeetCode ↗</a></summary><div class="body"><div class="desc">null</div><div class="sol"><div class="solh">Solution · java</div><pre class="code">class TwoSum {
     private HashMap&lt;Integer, Integer&gt; map;
     public TwoSum() {
         map = new HashMap&lt;&gt;();
